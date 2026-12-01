@@ -302,3 +302,10 @@ html.menu-opened .mobile-overlay {display:block;}
 .quick ul li {display:flex; flex-direction:column; justify-content:center; border-radius:100%; width:120px; height:120px; border:1px solid #fff; background:#fff; margin-bottom:15px; border:1px solid #ddd;}
 .quick ul li:nth-child(4) {background:#f9e000; border-color:#f9e000; border-bottom:0;}
 .quick ul li:last-child {background:transparent; padding:0; margin:0; border-bottom:0; border:0; height:auto;}
+/* AI&Digital menu group labels */
+#gnb .submenu > ul > li.grp {font-size:13px; font-weight:700; color:#004d7b; letter-spacing:.04em; margin:14px 10px 4px; padding-top:8px; border-top:1px solid rgba(0,77,123,.25);}
+#gnb .submenu > ul > li.grp:first-child {margin-top:20px; border-top:0; padding-top:0;}
+.mobile-navigation .nav-menu .submenu > ul > li.grp {font-size:12px; font-weight:700; color:#8fb0ff; padding:8px 0 2px;}
+/* dropdowns: fit the longest item on one line */
+#gnb .submenu {width:auto; min-width:100%; left:50%; transform:translateX(-50%);}
+#gnb .submenu > ul > li > a, #gnb .submenu > ul > li.grp {white-space:nowrap; padding:0 18px;}
