@@ -83,6 +83,40 @@
 	<!--[if lte IE 9]
 		<script src="../js/html5.js"></script>
 	<![endif]-->	
+<style>
+	/* ICI Korea certification section */
+	.icik-chips {display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:10px; margin-top:20px;}
+	.icik-chips li {background:#004d7b; color:#fff; text-align:center; padding:18px 10px; font-size:16px; font-weight:500; line-height:1.4;}
+	.icik-chips li span {display:block; font-size:13px; opacity:.75; font-weight:400; margin-top:4px;}
+	.icik-steps {display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:16px; margin-top:20px; counter-reset:st;}
+	.icik-steps li {position:relative; border:1px solid #dfdfdf; padding:24px 20px 22px; background:#fff;}
+	.icik-steps li .n {font-family:'Pretendard',sans-serif; font-size:30px; font-weight:700; color:#004d7b; line-height:1;}
+	.icik-steps li .t {font-size:17px; font-weight:600; color:#242424; margin:12px 0 8px; line-height:1.45;}
+	.icik-steps li .d {font-size:14px; color:#555; line-height:1.65;}
+	.icik-cards {display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:16px; margin-top:20px;}
+	.icik-cards.c3 {grid-template-columns:repeat(3,minmax(0,1fr));}
+	.icik-cards li {background:#f3f6f9; padding:22px 20px;}
+	.icik-cards li .t {font-size:17px; font-weight:600; color:#004d7b; margin-bottom:8px;}
+	.icik-cards li .d {font-size:14px; color:#454545; line-height:1.65;}
+	.icik-cards li ul li {background:none; padding:0 0 0 .8em; text-indent:-.8em; font-size:14px; color:#454545; line-height:1.75;}
+	.icik-req {margin-top:16px; border:1px solid #dfdfdf; padding:20px 24px; background:#fff;}
+	.icik-req dt {font-size:17px; font-weight:600; color:#242424; margin-bottom:8px;}
+	.icik-req dd {font-size:15px; color:#454545; line-height:1.8; padding-left:.9em; text-indent:-.9em;}
+	.icik-req dd.note {color:#777; font-size:14px;}
+	.icik-cert-head {display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 14px; margin-bottom:6px;}
+	.icik-cert-head h4 {font-size:24px; font-weight:700; color:#004d7b;}
+	.icik-cert-head span {font-size:15px; color:#777;}
+	.icik-lead {font-size:17px; color:#242424; font-weight:500; margin-bottom:6px;}
+	.icik-btns {display:flex; flex-wrap:wrap; justify-content:center; gap:12px; margin-top:50px;}
+	.icik-btns .down-wrap {margin:0;}
+	.icik-btns .btn.line {background:#fff; color:#004d7b; border:1px solid #004d7b;}
+	.table-responsive {overflow-x:auto;}
+	@media (max-width:1024px){ .icik-chips {grid-template-columns:repeat(3,minmax(0,1fr));} .icik-steps, .icik-cards {grid-template-columns:repeat(2,minmax(0,1fr));} }
+	@media (max-width:640px){ .icik-chips, .icik-steps, .icik-cards, .icik-cards.c3 {grid-template-columns:minmax(0,1fr);} .icik-cert-head h4 {font-size:20px;} .icik-btns {margin-top:30px;} }
+	#certification {margin-top:100px;}
+	.cert-head {font-size:28px; font-weight:600;}
+	@media (max-width:640px){ #certification {margin-top:60px;} .cert-head {font-size:22px;} }
+</style>
 </head>
 <body id="sub">
 <div id="skipToContent">
@@ -113,9 +147,8 @@
 								<li><a href="sub02_01.html">내부감사 품질평가</a></li>
 								<li><a href="sub02_02.html">전략 및 성과관리 체계</a></li>
 								<li><a href="sub02_03.html">전사리스크 관리</a></li>
-								<li><a href="sub02_04.html">내부통제 평가</a></li>
+								<li><a href="sub02_04.html">내부통제 평가·인증</a></li>
 								<li><a href="sub02_05.html">인권영향평가</a></li>
-								<li><a href="sub02_06.html">국제내부통제경영인증</a></li>
 							</ul>
 						</div>
 					</li>
@@ -199,16 +232,15 @@
 						<li class=""><a href="../sub/sub02_01.html">내부감사 품질평가</a></li>
 						<li class=""><a href="../sub/sub02_02.html">전략 및 성과관리 체계</a></li>
 						<li class=""><a href="../sub/sub02_03.html">전사리스크 관리</a></li>
-						<li class="active"><a href="../sub/sub02_04.html">내부통제 평가</a></li>
+						<li class="active"><a href="../sub/sub02_04.html">내부통제 평가·인증</a></li>
 						<li class=""><a href="../sub/sub02_05.html">인권영향평가</a></li>
-						<li class=""><a href="../sub/sub02_06.html">국제내부통제경영인증</a></li>
 					</ul>
 				</div>
 			</div>
 		</div>
 		<div id="contArea">
 			<div class="sub-title">			
-				<h2>내부통제 평가</h2>
+				<h2>내부통제 평가·인증</h2>
 			</div>
 			<div class="real-cont">
 				<!--// content -->	
@@ -256,6 +288,52 @@
 								</ul>
 							</div>
 						</div>
+					</div>
+				</div>
+								<div class="evaluation-wrap" id="certification">
+					<div class="cnt"><div class="quality-tit cert-head">국제내부통제경영인증</div></div>
+					<div class="cnt">
+						<div class="evaluation" style="background-image:url('../images/sub/evaluation-bg.png');">
+							<h3><span>“ </span>ICI의 글로벌 기준에 따라 기관의 내부통제 기반을 종합적으로 진단하여 <br>
+							신뢰성 있는 평가를 제공합니다.<span>”</span></h3>
+						</div>
+					</div>
+					<div class="cnt">
+						<div class="doc-tit"><h3>서비스 개요</h3></div>
+						<div class="evaluation-wrap-txt">전 세계적으로 공인된 COSO 내부통제 프레임워크(COSO Internal Control Framework)를 기반으로 조직의 내부통제 수준을 진단하고, 경영 투명성과 리스크 관리 역량을 강화하는 「내부통제경영인증서비스」를 제공합니다.
+						COSO의 5대 구성요소를 중심으로 조직의 내부통제 설계와 운영을 체계적으로 분석하고, 데이터 기반의 정밀한 평가를 통해 내부통제의 실효성을 검증합니다.<br>
+						체계적이고 정밀한 진단을 통해 기관의 내부통제 수준을 객관적으로 평가하고, 내부통제 등급을 산정하여 ICI 명의의 「국제 내부통제경영 인증서」를 발급합니다.</div>
+					</div>
+					<div class="cnt">
+						<div class="doc-tit"><h3>진단 기준 : COSO 5대 구성요소</h3></div>
+						<ul class="icik-chips">
+							<li>통제환경<span>Control Environment</span></li>
+							<li>위험평가<span>Risk Assessment</span></li>
+							<li>통제활동<span>Control Activities</span></li>
+							<li>정보 및 커뮤니케이션<span>Information &amp; Communication</span></li>
+							<li>모니터링 활동<span>Monitoring Activities</span></li>
+						</ul>
+					</div>
+					<div class="cnt">
+						<div class="doc-tit"><h3>인증 절차</h3></div>
+						<ol class="icik-steps">
+							<li><div class="n">01</div><div class="t">내부통제 수준 진단</div><div class="d">ICI 국제 기준에 따라 기관의 내부통제 수준을 진단합니다.</div></li>
+							<li><div class="n">02</div><div class="t">설계 및 운영의 종합적 평가</div><div class="d">내부통제의 설계와 운영을 데이터 기반으로 정밀하게 평가합니다.</div></li>
+							<li><div class="n">03</div><div class="t">등급 산정 및 인증서 발급</div><div class="d">내부통제 등급을 산정하고 ICI 명의의 국제 내부통제경영 인증서를 발급합니다.</div></li>
+							<li><div class="n">04</div><div class="t">지속적 개선 및 리스크 관리 강화</div><div class="d">진단 결과를 바탕으로 내부통제 체계의 지속적인 개선을 지원합니다.</div></li>
+						</ol>
+					</div>
+					<div class="cnt">
+						<div class="doc-tit"><h3>기대 효과</h3></div>
+						<ul class="icik-cards c3">
+							<li><div class="t">내부통제 체계 고도화</div><div class="d">국제 기준에 따른 진단으로 내부통제 설계·운영의 취약점을 찾아 개선합니다.</div></li>
+							<li><div class="t">리스크 관리 역량 내재화</div><div class="d">조직 전반의 리스크 관리 역량을 강화하고 내재화합니다.</div></li>
+							<li><div class="t">투명경영 문화 확립</div><div class="d">객관적 인증으로 대외 신뢰도를 높이고 지속가능한 투명경영 문화를 확립합니다.</div></li>
+						</ul>
+					</div>
+					<div class="icik-btns">
+						<div class="down-wrap"><a href="../uploaded/board/downloads/ICIK_BROCHURE.pdf" target="_blank" class="btn" download="한국내부통제협회_브로슈어.pdf">안내자료 다운로드 <span><img src="../images/sub/download.png" alt=""></span></a></div>
+						<div class="down-wrap"><a href="https://www.icikorea.kr" target="_blank" rel="noopener" class="btn line">인증 문의하기</a></div>
 					</div>
 				</div>
 				<!-- content //-->
