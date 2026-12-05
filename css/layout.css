@@ -169,10 +169,16 @@ html.menu-opened .mobile-overlay {display:block;}
 .sub-visual.bg1_4 {background-image:url("../images/common/sv1_4.jpg");}
 .sub-visual.bg2 {background-image:url("../images/common/sv2.jpg");}
 .sub-visual.bg3 {background-image:url("../images/common/sv3.jpg");}
-.sub-visual.bg4 {background-image:url("../images/common/sv4.jpg");}
+.sub-visual.bg4 {background-image:url("../images/common/sv4_ai.jpg");}
 .sub-visual.bg5 {background-image:url("../images/common/sv5.jpg");}
 .sub-visual.bg6 {background-image:url("../images/common/sv6.jpg");}
 .sub-visual.bg7 {background-image:url("../images/common/sv7.jpg");}
+/* Consulting: one background per service */
+.sub-visual.bg2_1 {background-image:url("../images/common/sv2_1.jpg");}
+.sub-visual.bg2_2 {background-image:url("../images/common/sv2_2.jpg");}
+.sub-visual.bg2_3 {background-image:url("../images/common/sv2_3.jpg");}
+.sub-visual.bg2_4 {background-image:url("../images/common/sv2_4.jpg");}
+.sub-visual.bg2_5 {background-image:url("../images/common/sv2_5.jpg");}
 .sub-visual .cell {display:table-cell; vertical-align:middle; width:100%; height:100%;}                                                                                                                                                                                                                                                                                                                                                                                
 .sub-visual .in {text-align:left; width: 100%; max-width:1200px; margin: 0 auto;}
 .sub-visual .in h2 {font-weight:600; letter-spacing:-.03em; font-size:45px; line-height:1.3em; text-align:center; color:#fff;}
@@ -309,3 +315,5 @@ html.menu-opened .mobile-overlay {display:block;}
 /* dropdowns: fit the longest item on one line */
 #gnb .submenu {width:auto; min-width:100%; left:50%; transform:translateX(-50%);}
 #gnb .submenu > ul > li > a, #gnb .submenu > ul > li.grp {white-space:nowrap; padding:0 18px;}
+/* title legibility over the detailed service backgrounds */
+.sub-visual[class*="bg2_"] .in h2, .sub-visual.bg4 .in h2 {text-shadow:0 2px 14px rgba(0,10,40,.55);}
