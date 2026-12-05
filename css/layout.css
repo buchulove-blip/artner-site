@@ -316,6 +316,6 @@ html.menu-opened .mobile-overlay {display:block;}
 #gnb .submenu {width:auto; min-width:100%; left:50%; transform:translateX(-50%);}
 #gnb .submenu > ul > li > a, #gnb .submenu > ul > li.grp {white-space:nowrap; padding:0 18px;}
 /* title legibility over the detailed service backgrounds */
-.sub-visual[class*="bg2_"] .in h2, .sub-visual.bg4 .in h2 {text-shadow:0 2px 14px rgba(0,10,40,.55);}
-/* left-aligned title on the service backgrounds (empty area is on the left) */
-.sub-visual[class*="bg2_"] .in h2, .sub-visual.bg4 .in h2 {text-align:left;}
+.sub-visual .in h2 {text-shadow:0 2px 14px rgba(0,10,40,.55);}
+/* left-aligned header titles on all sub pages */
+.sub-visual .in h2 {text-align:left;}
