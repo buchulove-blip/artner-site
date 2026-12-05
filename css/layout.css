@@ -163,15 +163,15 @@ html.menu-opened .mobile-overlay {display:block;}
 
 /* sub */                                                                                                                                                                                                                                                                                                                                                                                                                                                          
 .sub-visual {position:relative; display:table; table-layout:fixed; width:100%; margin:0 auto; height:460px; background-color:#fff; background-position:50% 50%; background-repeat:no-repeat; background-size:cover;}                                                                                                                                                                                                                                                                       
-.sub-visual.bg1 {background-image:url("../images/common/sv1.jpg");}
+.sub-visual.bg1 {background-image:url("../images/common/sv1_company.jpg");}
 .sub-visual.bg1_2 {background-image:url("../images/common/sv1_2.jpg");}
 .sub-visual.bg1_3 {background-image:url("../images/common/sv1_3.jpg");}
 .sub-visual.bg1_4 {background-image:url("../images/common/sv1_4.jpg");}
 .sub-visual.bg2 {background-image:url("../images/common/sv2.jpg");}
-.sub-visual.bg3 {background-image:url("../images/common/sv3.jpg");}
+.sub-visual.bg3 {background-image:url("../images/common/sv3_edu.jpg");}
 .sub-visual.bg4 {background-image:url("../images/common/sv4_ai.jpg");}
 .sub-visual.bg5 {background-image:url("../images/common/sv5.jpg");}
-.sub-visual.bg6 {background-image:url("../images/common/sv6.jpg");}
+.sub-visual.bg6 {background-image:url("../images/common/sv6_contact.jpg");}
 .sub-visual.bg7 {background-image:url("../images/common/sv7.jpg");}
 /* Consulting: one background per service */
 .sub-visual.bg2_1 {background-image:url("../images/common/sv2_1.jpg");}

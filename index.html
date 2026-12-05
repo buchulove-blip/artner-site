@@ -86,6 +86,10 @@
 <style>
 	/* Our Service: 3 cards centered */
 	.main-service-list ul {justify-content:center;}
+	.main-service-list ul li .img img {width:100%; height:auto; border-radius:10px;}
+	/* banners: subjects sit on the right, so keep the right side when the image is enlarged */
+	@media (max-width:1680px){ .main-visual .img img {margin-left:-40%;} }
+	@media (max-width:640px){ .main-visual .img img {margin-left:-95%;} .main-visual .txt-box h2 {text-shadow:0 2px 12px rgba(0,10,40,.6);} }
 	/* EOSA banner link */
 	.main-visual .eosa-banner-btn {display:table; margin-top:22px; padding:12px 26px; border:1px solid rgba(255,255,255,.8); color:#fff; font-size:17px; font-weight:500;}
 	.main-visual .eosa-banner-btn:hover {background:#fff; color:#0d1b3d;}
@@ -186,7 +190,7 @@
 
 
 								<div class="item">
-					<div class="img"><img src="uploaded/banner/326c9a0fa9c198764ae181cca3cb6189.jpg" alt=""></div>
+					<div class="img"><img src="uploaded/banner/main_review.jpg" alt=""></div>
 					<div class="caption">
 						<div class="con-wrap">
 							<div class="capwrap">
@@ -216,7 +220,7 @@ with our approach</h2>
 					</div>
 				</div>
 								<div class="item">
-					<div class="img"><img src="uploaded/banner/aa6d60075611e949451106546b22bff4.jpg" alt=""></div>
+					<div class="img"><img src="uploaded/banner/main_control.jpg" alt=""></div>
 					<div class="caption">
 						<div class="con-wrap">
 							<div class="capwrap">
@@ -245,7 +249,7 @@ with our training</h2>
 					</div>
 				</div>
 								<div class="item">
-					<div class="img"><img src="uploaded/banner/85939c337815c60bf5f253ace3517ab0.jpg" alt=""></div>
+					<div class="img"><img src="uploaded/banner/main_data.jpg" alt=""></div>
 					<div class="caption">
 						<div class="con-wrap">
 							<div class="capwrap">
@@ -345,19 +349,19 @@ EOSA.AI</h2>
 				<ul>
 					<li>
 						<a href="sub/sub02_01.html">
-							<div class="img"><img src="images/main/main-service1.png" alt=""></div>
+							<div class="img"><img src="images/main/main-service-consulting.jpg" alt="Consulting"></div>
 							<div class="tit">Consulting</div>
 						</a>
 					</li>
 					<li>
 						<a href="sub/sub03_01.html">
-							<div class="img"><img src="images/main/main-service2.png" alt=""></div>
+							<div class="img"><img src="images/main/main-service-edu.jpg" alt="Edu &amp; Certi"></div>
 							<div class="tit">Edu & Certi</div>
 						</a>
 					</li>
 					<li>
 						<a href="sub/sub04_03.html">
-							<div class="img"><img src="images/main/main-service3.png" alt=""></div>
+							<div class="img"><img src="images/main/main-service-aidigital.jpg" alt="AI&amp;Digital"></div>
 							<div class="tit">AI&amp;Digital</div>
 						</a>
 					</li>

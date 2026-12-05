@@ -84,10 +84,13 @@
 		<script src="../js/html5.js"></script>
 	<![endif]-->	
 <style>
-	/* Our Service: 3 cards */
-	.service ul li {width:33.333%;}
-	.service ul li .img-wrap {background-size:cover; background-position:center; background-repeat:no-repeat;}
-	@media (max-width:480px){ .service ul li {width:100%;} }
+	/* Our Service: service cards */
+	.service-tiles {display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px;}
+	.service-tiles a {display:block; border-radius:10px; overflow:hidden; box-shadow:0 2px 10px rgba(0,40,90,.08); transition:transform .2s, box-shadow .2s;}
+	.service-tiles a:hover {transform:translateY(-4px); box-shadow:0 8px 22px rgba(0,40,90,.18);}
+	.service-tiles img {display:block; width:100%; height:auto;}
+	@media (max-width:900px){ .service-tiles {grid-template-columns:repeat(2,minmax(0,1fr));} }
+	@media (max-width:560px){ .service-tiles {grid-template-columns:minmax(0,1fr);} }
 </style>
 </head>
 <body id="sub">
@@ -214,52 +217,16 @@
 			</div>
 			<div class="real-cont">
 				<!--// content -->	
-				<div class="service">
-					<ul>
-						<li>
-							<a href="../sub/sub02_01.html">
-								<div class="img-wrap" style="background-image:url('../images/sub/service1.jpg');">
-									<div class="tit">Consulting</div>
-									<span><img src="../images/sub/download.png"></span>
-								</div>
-								<div class="txt">
-									<p>· 내부감사 품질평가</p>
-									<p>· 전략 및 성과관리 체계</p>
-									<p>· 전사리스크 관리</p>
-									<p>· 내부통제 평가·인증</p>
-									<p>· 인권영향평가</p>
-								</div>
-							</a>
-						</li>
-						<li>
-							<a href="../sub/sub03_01.html">
-								<div class="img-wrap" style="background-image:url('../images/sub/service2.jpg');">
-									<div class="tit">Edu & Certi</div>
-									<span><img src="../images/sub/download.png"></span>
-								</div>
-								<div class="txt">
-									<p>· KCIA 내부감사사</p>
-									<p>· ICCP 국제공인전산감사사</p>
-									<p>· 내부통제 기본과정</p>
-								</div>
-							</a>
-						</li>
-						<li>
-							<a href="../sub/sub04_03.html">
-								<div class="img-wrap" style="background-image:url('../images/sub/service3.jpg');">
-									<div class="tit">AI&amp;Digital</div>
-									<span><img src="../images/sub/download.png"></span>
-								</div>
-								<div class="txt">
-									<p>· EOSA.AI</p>
-									<p>· CaseWare IDEA</p>
-									<p>· Jacksoft JCAATs</p>
-									<p>· Data Audit Co/Out-Sourcing</p>
-									<!-- <p>· NAVEX Whistle B</p> -->
-								</div>
-							</a>
-						</li>
-					</ul>
+				<div class="service-tiles">
+					<a href="../sub/sub02_01.html"><img src="../images/sub/services/service1.jpg" alt="내부감사 품질평가" loading="lazy"></a>
+					<a href="../sub/sub02_02.html"><img src="../images/sub/services/service2.jpg" alt="전략 및 성과관리 체계" loading="lazy"></a>
+					<a href="../sub/sub02_03.html"><img src="../images/sub/services/service3.jpg" alt="전사리스크 관리" loading="lazy"></a>
+					<a href="../sub/sub02_04.html"><img src="../images/sub/services/service4.jpg" alt="내부통제 평가·인증" loading="lazy"></a>
+					<a href="../sub/sub02_05.html"><img src="../images/sub/services/service5.jpg" alt="인권영향평가" loading="lazy"></a>
+					<a href="../sub/sub03_01.html"><img src="../images/sub/services/service6.jpg" alt="교육 및 자격인증" loading="lazy"></a>
+					<a href="../sub/sub04_01.html"><img src="../images/sub/services/service7.jpg" alt="감사 소프트웨어" loading="lazy"></a>
+					<a href="../sub/sub05_01.html"><img src="../images/sub/services/service8.jpg" alt="감사데이터 분석" loading="lazy"></a>
+					<a href="../sub/sub04_03.html"><img src="../images/sub/services/service9.jpg" alt="AI 감사서비스 어사(EOSA)" loading="lazy"></a>
 				</div>
 				<!-- content //-->
 			</div>
