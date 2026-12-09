@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>전송 확인</title>
+<style>
+ body {margin:0; background:#f2f6f8; font-family:'Pretendard','Noto Sans KR',sans-serif;}
+ .view-pop {background:#f2f6f8; text-align:center; padding:1px 0 24px;}
+ .view-pop h3 {font-size:18px; font-weight:500; color:#242424; margin:44px 0 28px;}
+ .btns-wrap {display:flex; justify-content:center;}
+ .btns-wrap .btns {margin:0 10px; width:100px; height:40px; border:1px solid #004d7b; border-radius:30px; color:#fff; background:#004d7b; line-height:40px; text-decoration:none; font-size:15px;}
+ .btns-wrap .btns.last {background:transparent; color:#004d7b;}
+</style>
+</head>
+<body>
+<div class="view-pop">
+ <h3>입력한 내용을 전송하시겠습니까?</h3>
+ <div class="btns-wrap">
+  <a href="#" class="btns" id="yes">예</a>
+  <a href="#" class="btns last" id="no">아니오</a>
+ </div>
+</div>
+<script>
+ function closePop() { try { parent.jQuery.fancybox.close(); } catch (e) {} }
+ document.getElementById('yes').onclick = function (e) { e.preventDefault(); var ok = false; try { ok = parent.submitForm(); } catch (err) {} if (!ok) closePop(); };
+ document.getElementById('no').onclick = function (e) { e.preventDefault(); closePop(); };
+</script>
+</body>
+</html>
