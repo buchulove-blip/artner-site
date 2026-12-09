@@ -18,6 +18,7 @@
       setTimeout(function () { opts.success && opts.success(D.products, "success"); d3.resolve(D.products); }, 0);
       return d3.promise();
     }
+    if (/^pop_(privacy|email)\.html$/.test(key) && /^https?:/.test(location.protocol)) return origAjax.apply(this, arguments);  // 웹에서는 실제 파일을 읽음
     if (D.fragments && D.fragments[key] !== undefined) {
       var html = D.fragments[key];
       var d2 = $.Deferred();
