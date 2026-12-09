@@ -76,8 +76,8 @@
     list("schedules", "sort=start").then(function (items) {
       var ev = items.map(function (s) { var end = new Date(s.end || s.start); end.setUTCDate(end.getUTCDate() + 1);
         return { title: s.title, start: (s.start || "").slice(0, 10), end: end.toISOString().slice(0, 10), description: (s.time_text ? "[" + s.time_text + "] " : "") + (s.description || s.title) }; });
-      var res = JSON.stringify(ev); opts.success && opts.success(res); d.resolve(res);
-    }).catch(function () { var res = (window.ARTNER_STATIC || {}).products || "[]"; opts.success && opts.success(res); d.resolve(res); });
+      var res = JSON.stringify(ev); opts.success && opts.success(res, "success"); d.resolve(res);
+    }).catch(function () { var res = (window.ARTNER_STATIC || {}).products || "[]"; opts.success && opts.success(res, "success"); d.resolve(res); });
     return d.promise();
   };
 

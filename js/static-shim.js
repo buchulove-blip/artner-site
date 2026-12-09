@@ -10,18 +10,18 @@
       var idx = opts.data && opts.data.idx;
       var res = (D.youtube || {})[idx] || '';
       var d = $.Deferred();
-      setTimeout(function () { opts.success && opts.success(res); d.resolve(res); }, 0);
+      setTimeout(function () { opts.success && opts.success(res, "success"); d.resolve(res); }, 0);
       return d.promise();
     }
     if (key === 'ajax_get_products.php') {
       var d3 = $.Deferred();
-      setTimeout(function () { opts.success && opts.success(D.products); d3.resolve(D.products); }, 0);
+      setTimeout(function () { opts.success && opts.success(D.products, "success"); d3.resolve(D.products); }, 0);
       return d3.promise();
     }
     if (D.fragments && D.fragments[key] !== undefined) {
       var html = D.fragments[key];
       var d2 = $.Deferred();
-      setTimeout(function () { opts.success && opts.success(html); d2.resolve(html); }, 0);
+      setTimeout(function () { opts.success && opts.success(html, "success"); d2.resolve(html); }, 0);
       return d2.promise();
     }
     return origAjax.apply(this, arguments);
