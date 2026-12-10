@@ -94,7 +94,9 @@
 	/* banner with its own text: whole image is the link */
 	.main-visual .banner-linked .caption {pointer-events:none;}
 	.main-visual .banner-linked .control {pointer-events:auto;}
-	@media (max-width:640px){ .main-visual .banner-linked .img img {width:172%; max-width:172%; margin-left:-52%;} .main-visual .banner-linked .txt-box h2 {min-height:36vw;} }
+	.main-visual .banner-map {position:relative;} .main-visual .banner-map img {display:block;}
+	.main-visual .banner-map a {position:absolute; left:0; right:0;} .main-visual .banner-map .bm-top {top:0; height:53%;} .main-visual .banner-map .bm-bottom {top:53%; bottom:0;}
+	@media (max-width:640px){ .main-visual .banner-linked .img img {width:150%; max-width:150%; margin-left:-40%;} .main-visual .banner-linked .txt-box h2 {min-height:44vw;} }
 	/* EOSA banner link */
 	.main-visual .eosa-banner-btn {display:table; margin-top:22px; padding:12px 26px; border:1px solid rgba(255,255,255,.8); color:#fff; font-size:17px; font-weight:500;}
 	.main-visual .eosa-banner-btn:hover {background:#fff; color:#0d1b3d;}
@@ -195,7 +197,7 @@
 
 
 								<div class="item banner-linked">
-					<div class="img"><a href="sub/sub03_02.html" aria-label="ICCP 국제공인전산감사사 자격취득 과정 안내"><img src="uploaded/banner/main_iccp.jpg" alt="ICCP 국제공인전산감사사 자격취득 과정 - 교육 일정 매월 셋째 주, 교육 기간 5일(40시간)"></a></div>
+					<div class="img"><div class="banner-map"><img src="uploaded/banner/main_iccp.jpg" alt="ICCP 국제공인전산감사사 · CICS 국제공인 내부통제사(국내 최초의 국제공인 내부통제 자격시험)"><a class="bm-top" href="sub/sub03_02.html" aria-label="ICCP 국제공인전산감사사 과정 안내"></a><a class="bm-bottom" href="sub/sub03_05.html" aria-label="CICS 국제공인 내부통제사 과정 안내"></a></div></div>
 					<div class="caption">
 						<div class="con-wrap">
 							<div class="capwrap">
