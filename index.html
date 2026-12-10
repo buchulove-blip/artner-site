@@ -91,6 +91,10 @@
 	/* banners: subjects sit on the right, so keep the right side when the image is enlarged */
 	@media (max-width:1680px){ .main-visual .img img {margin-left:-40%;} }
 	@media (max-width:640px){ .main-visual .img img {margin-left:-95%;} .main-visual .txt-box h2 {text-shadow:0 2px 12px rgba(0,10,40,.6);} }
+	/* banner with its own text: whole image is the link */
+	.main-visual .banner-linked .caption {pointer-events:none;}
+	.main-visual .banner-linked .control {pointer-events:auto;}
+	@media (max-width:640px){ .main-visual .banner-linked .img img {width:172%; max-width:172%; margin-left:-52%;} .main-visual .banner-linked .txt-box h2 {min-height:36vw;} }
 	/* EOSA banner link */
 	.main-visual .eosa-banner-btn {display:table; margin-top:22px; padding:12px 26px; border:1px solid rgba(255,255,255,.8); color:#fff; font-size:17px; font-weight:500;}
 	.main-visual .eosa-banner-btn:hover {background:#fff; color:#0d1b3d;}
@@ -190,7 +194,38 @@
 			<div class="items">
 
 
-								<div class="item">
+								<div class="item banner-linked">
+					<div class="img"><a href="sub/sub03_02.html" aria-label="ICCP 국제공인전산감사사 자격취득 과정 안내"><img src="uploaded/banner/main_iccp.jpg" alt="ICCP 국제공인전산감사사 자격취득 과정 - 교육 일정 매월 셋째 주, 교육 기간 5일(40시간)"></a></div>
+					<div class="caption">
+						<div class="con-wrap">
+							<div class="capwrap">
+								<div class="txt-box">
+									<h2></h2>
+									<div class="control"> 
+										<ul class="slick-dots">
+											<li class="slick-active" role="presentation">
+												<button></button>
+											</li>
+											<li class="" role="presentation">
+												<button></button>
+											</li>
+											<li class="" role="presentation">
+												<button></button>
+											</li>
+											<li class="" role="presentation">
+												<button></button>
+											</li>
+											<li class="" role="presentation">
+												<button></button>
+											</li>
+										</ul> 
+									</div> 
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="item">
 					<div class="img"><img src="uploaded/banner/main_review.jpg" alt=""></div>
 					<div class="caption">
 						<div class="con-wrap">
@@ -201,6 +236,9 @@ minimize waste <br />
 with our approach</h2>
 									<div class="control"> 
 										<ul class="slick-dots">
+											<li class="" role="presentation">
+												<button></button>
+											</li>
 											<li class="slick-active" role="presentation">
 												<button></button>
 											</li>
@@ -220,7 +258,7 @@ with our approach</h2>
 						</div>
 					</div>
 				</div>
-								<div class="item">
+				<div class="item">
 					<div class="img"><img src="uploaded/banner/main_control.jpg" alt=""></div>
 					<div class="caption">
 						<div class="con-wrap">
@@ -233,6 +271,9 @@ with our training</h2>
 											<li class="" role="presentation">
 												<button></button>
 											</li>
+											<li class="" role="presentation">
+												<button></button>
+											</li>
 											<li class="slick-active" role="presentation">
 												<button></button>
 											</li>
@@ -249,7 +290,7 @@ with our training</h2>
 						</div>
 					</div>
 				</div>
-								<div class="item">
+				<div class="item">
 					<div class="img"><img src="uploaded/banner/main_data.jpg" alt=""></div>
 					<div class="caption">
 						<div class="con-wrap">
@@ -265,6 +306,9 @@ audit software</h2>
 											<li class="" role="presentation">
 												<button></button>
 											</li>
+											<li class="" role="presentation">
+												<button></button>
+											</li>
 											<li class="slick-active" role="presentation">
 												<button></button>
 											</li>
@@ -277,7 +321,8 @@ audit software</h2>
 							</div>
 						</div>
 					</div>
-				</div><div class="item">
+				</div>
+				<div class="item">
 					<div class="img"><img src="uploaded/banner/eosa_main.jpg" alt=""></div>
 					<div class="caption">
 						<div class="con-wrap">
@@ -289,6 +334,9 @@ EOSA.AI</h2>
 									<a href="sub/sub04_03.html" class="eosa-banner-btn">EOSA.AI 알아보기 →</a>
 									<div class="control"> 
 										<ul class="slick-dots">
+											<li class="" role="presentation">
+												<button></button>
+											</li>
 											<li class="" role="presentation">
 												<button></button>
 											</li>
