@@ -55,7 +55,7 @@
 
 .gallery-list ul li .con-wrap {display:flex; flex-direction:column; justify-content:center; min-height:277px; border-radius:25px; box-shadow:6px 0px 21px rgba(0, 0, 0, 0.14); padding:0 20px;}
 .gallery-list ul li .con-wrap .tt-wrap {position:relative; margin-bottom:60px;}
-.gallery-list ul li .con-wrap .s-tt {position:absolute; margin:0 auto; top:0; left:50%; margin-left:-40px; display:block; width:80px; height:35px; line-height:35px; background:#d1d727; border-radius:25px; color:#fff; font-weight:500;}
+.gallery-list ul li .con-wrap .s-tt {position:absolute; margin:0 auto; top:0; left:50%; margin-left:-40px; display:block; width:80px; height:35px; line-height:35px; background:#8f78e0; border-radius:25px; color:#fff; font-weight:500;}
 .gallery-list ul li .con-wrap .s-tt.color {display:none; position:absolute; top:0; left:50%; margin-left:-40px; background:#fff; color:#333;}
 .gallery-list ul li .con-wrap .tit {font-size:18px; font-weight:500; color:#333; letter-spacing:-.03em; line-height:1.556em; text-align:left; overflow: hidden;
     text-overflow: ellipsis;
@@ -66,8 +66,8 @@
     -webkit-box-orient: vertical;
 }
 .gallery-list ul li .con-wrap .date {font-size:15px; color:#999; letter-spacing:-.03em; line-height:1.867em; text-align:left; margin-bottom:10px; padding-top:25px;}
-.gallery-list ul li .con-wrap .d-day {font-size:15px; font-weight:600; letter-spacing:-.03em; color:#d1d727; line-height:1.867em; text-align:right;}
-.gallery-list ul li:hover .con-wrap {background: linear-gradient(to bottom right, #d1d727, #dce274);}
+.gallery-list ul li .con-wrap .d-day {font-size:15px; font-weight:600; letter-spacing:-.03em; color:#8f78e0; line-height:1.867em; text-align:right;}
+.gallery-list ul li:hover .con-wrap {background: linear-gradient(to bottom right, #8f78e0, #c9bdf3);}
 .gallery-list ul li:hover .con-wrap .s-tt.color {display:block;}
 .gallery-list ul li:hover .con-wrap .tit {}
 .gallery-list ul li:hover .con-wrap .date {border-top:1px solid rgba(255, 255, 255, 0.5); color:#333;}
@@ -124,7 +124,7 @@
 .calendar-head .cal-prev {background-image:url("../images/bbs/cal_prev.png");}
 .calendar-head .cal-next {background-image:url("../images/bbs/cal_next.png");}
 .calendar table {width:100%; table-layout:fixed; border-collapse:collapse; border-spacing:0px;}
-.calendar table th {padding:12px 4px; text-align:center; background:#004d7b; color:#fff; font-size:16px; line-height:1.4em; font-weight:500;}
+.calendar table th {padding:12px 4px; text-align:center; background:#5b43bf; color:#fff; font-size:16px; line-height:1.4em; font-weight:500;}
 .calendar table td {height:150px; vertical-align:top; border:1px solid #ddd; color:#454545; font-size:15px; line-height:1.4em; letter-spacing:-.03em;}
 .calendar table tr th:first-child,
 .calendar table tr td:first-child .cal-date {color:#ea4044;}
@@ -174,8 +174,8 @@
 .board-form .item:last-child {margin-right:0;}
 .board-form + .buttons {margin-top:50px;}
 .question .buttons {text-align:center;}
-input.btn-pack.large.focus {width:200px; font-size:18px; height:60px; background:#001484; border-color:#001484; color:#fff;}
-input.btn-pack.large.focus.bg {font-size:18px; font-weight:500; line-height:50px; width:130px; background:#004d7b; border-color:#004d7b; height:50px;}
+input.btn-pack.large.focus {width:200px; font-size:18px; height:60px; background:#6a4fc8; border-color:#6a4fc8; color:#fff;}
+input.btn-pack.large.focus.bg {font-size:18px; font-weight:500; line-height:50px; width:130px; background:#5b43bf; border-color:#5b43bf; height:50px;}
 input.btn-pack.large.focus.bg.delete {background:#ababab; color:#fff; border-color:#ababab;}
 input.btn-pack.large.focus.color {background:#fff; color:#555;}
 
@@ -270,7 +270,7 @@ input.btn-pack.large.focus.color {background:#fff; color:#555;}
 .paginate {margin-top:40px;text-align:center;}
 .paginate a,  
 .paginate strong{display:inline-block;border-radius:100%; padding:0;margin:0 3px;width:38px;height:38px;font-size:15px;font-weight:500;line-height:38px;color:#555; text-decoration:none;text-align:center;vertical-align:middle;}  
-.paginate strong{color:#fff;border-color:#d1d727;background-color:#d1d727;}  
+.paginate strong{color:#fff;border-color:#8f78e0;background-color:#8f78e0;}  
 .paginate a:focus,
 .paginate a:hover {background-color:#f4f4f4;}
 .paginate a.direction{background-position:50% 50%;background-repeat:no-repeat;}

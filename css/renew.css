@@ -348,3 +348,63 @@ body {font-family:'Pretendard','Noto Sans KR',sans-serif;}
 	#sub .rn-subvis ~ .container-line .path-wrap .home a {width:46px;}
 }
 @media (max-width:640px){ .rn-intro p br {display:none;} }
+
+/* ---------- audit fixes: floating quick buttons (text pills) ---------- */
+.sub-quick .quick-wrap {position:fixed; right:24px; bottom:24px; top:auto !important; width:auto !important; z-index:90; display:flex; flex-direction:column; align-items:flex-end; gap:10px;}
+.sub-quick .quick-wrap a.quickmenu {position:static !important; display:inline-flex; align-items:center; gap:8px; height:48px; padding:0 22px; border-radius:24px; background:linear-gradient(90deg,#7d61e2,#6a4fc8); color:#fff; font-size:15px; font-weight:600; box-shadow:0 8px 22px rgba(86,57,179,.32); white-space:nowrap; transition:transform .2s, box-shadow .2s;}
+.sub-quick .quick-wrap a.quickmenu + a.quickmenu {margin-top:0;}
+.sub-quick .quick-wrap a.quickmenu:hover {transform:translateY(-2px); box-shadow:0 12px 26px rgba(86,57,179,.4);}
+.sub-quick .quick-wrap a.quickmenu img {display:none;}
+.rn-fab-ico {display:inline-block; width:8px; height:8px; border-radius:50%; background:#fff; opacity:.85;}
+@media (max-width:640px){
+	.sub-quick .quick-wrap {right:12px !important; bottom:12px; gap:8px;}
+	.sub-quick .quick-wrap a.quickmenu {height:40px; padding:0 16px; font-size:13px;}
+}
+
+/* ---------- audit fixes: number watermarks ---------- */
+@media (max-width:768px){
+	.quality-list ul li .num {font-size:40px; top:10px; left:20px; right:auto; color:rgba(106,79,200,.18);}
+	.quality-list ul li {padding-left:20px; padding-top:56px; padding-bottom:20px; min-height:0;}
+	.quality-list ul li:nth-child(4) {min-height:0;}
+}
+
+/* ---------- audit fixes: legacy buttons -> purple pills ---------- */
+.down-wrap .btn, .eosa .eosa-btn {border-radius:25px; background:linear-gradient(90deg,#7d61e2,#6a4fc8); box-shadow:0 6px 16px rgba(86,57,179,.22); transition:box-shadow .2s;}
+.down-wrap .btn:hover, .eosa .eosa-btn:hover {box-shadow:0 10px 22px rgba(86,57,179,.32);}
+input.btn-pack.large.focus, input.btn-pack.large.focus.bg {border-radius:25px; background:linear-gradient(90deg,#7d61e2,#6a4fc8); border:0; cursor:pointer;}
+input.btn-pack.large.focus.bg.delete {background:#ababab;}
+input.btn-pack.large.focus.color {background:#fff; color:#555; border:1px solid #ddd;}
+.btn-pack.medium.dark {border-radius:6px; background:#5b43bf; border-color:#5b43bf; color:#fff;}
+
+/* ---------- audit fixes: forms ---------- */
+.rn-req-note {font-size:14px; color:var(--rn-muted); margin:0 0 12px; text-align:right;}
+.rn-req-note em, .rn-req {color:#d9455f; font-style:normal;}
+input[type=checkbox] {width:18px; height:18px; accent-color:var(--rn-primary); vertical-align:middle;}
+@media (max-width:640px){
+	.write-wrap select, .board-write select, table select {max-width:100% !important; width:100%;}
+}
+
+/* ---------- audit fixes: footer ---------- */
+/* 방문자 수는 API 연결 시에만 표시 (정적 숫자 숨김) */
+#footer .visitant {display:none;}
+#footer .visitant.rn-on {display:flex;}
+.eosa .eosa-btn.line {background:#fff; color:#5b43bf; border:1px solid #c9bdf3; box-shadow:none;}
+.board-form table th {white-space:nowrap;}
+.board-form table .required {color:#d9455f;}
+@media (max-width:640px){
+	.board-form table select.input {max-width:100% !important;}
+	.board-form table col:first-child {width:28% !important;}
+}
+
+/* ---------- audit fixes: client logos on mobile (5 -> 3 columns) ---------- */
+@media (max-width:640px){
+	.main-customer-list .item-wrap .item-wraps {width:33.333%;}
+	.main-customer-list .item-wrap .item-wraps:nth-child(5n) {border-right:0;}
+	.main-customer-list .item-wrap .item-wraps:nth-child(3n) {border-right:1px solid #ddd;}
+	.main-customer-list .item-wrap .item-wraps .img img {width:100%; height:auto;}
+}
+@media (max-width:768px){ .quality-list ul li .txt br {display:none;} }
+.rn-cal-note {margin:0 0 16px; padding:12px 16px; border-radius:10px; background:var(--rn-primary-soft); color:var(--rn-text); font-size:15px;}
+.rn-cal-note a {color:var(--rn-primary); font-weight:700; text-decoration:underline;}
+.fc .fc-button-primary, .fc .fc-button-primary:hover, .fc .fc-button-primary:not(:disabled):active {background-color:#6a4fc8 !important; border-radius:50%;}
+@media (max-width:768px){ .learning-wrap ul li .num {font-size:36px; margin-bottom:6px; color:rgba(106,79,200,.25);} }

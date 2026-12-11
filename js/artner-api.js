@@ -98,7 +98,7 @@
     }).catch(function () {});
     get("/api/artner/counter").then(function (c) {
       var sp = $("#footer .visitant .number span");
-      if (sp.length > 1) { sp.eq(0).text("Total : " + c.total.toLocaleString("ko-KR") + "  / "); sp.eq(1).text("Today : " + c.today.toLocaleString("ko-KR")); }
+      if (sp.length > 1) { sp.eq(0).text("Total : " + c.total.toLocaleString("ko-KR") + "  / "); sp.eq(1).text("Today : " + c.today.toLocaleString("ko-KR")); $("#footer .visitant").addClass("rn-on"); }
     }).catch(function () {});
 
     /* 5. 메인 배너 */
