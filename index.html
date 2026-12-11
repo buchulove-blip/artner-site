@@ -41,6 +41,7 @@
 	<link rel="stylesheet" type="text/css" href="css/doc.css">
 	<link rel="stylesheet" type="text/css" href="css/board.css">
 	<link rel="stylesheet" type="text/css" href="css/reponsive.css">
+	<link rel="stylesheet" type="text/css" href="css/renew.css">
 	
 	<script type="text/javascript" src="js/jquery-1.11.1.min.js"></script>
 	<script type="text/javascript" src="js/jquery.easing.1.3.js"></script>
@@ -56,6 +57,7 @@
 <script type="text/javascript" src="js/static-shim.js"></script>
 <script type="text/javascript" src="js/artner-api.js"></script>
 <script type="text/javascript" src="js/script.js"></script>
+<script type="text/javascript" src="js/renew.js"></script>
 	<style>
 		@font-face {
 			font-family: 'GmarketSansMedium';
@@ -84,26 +86,6 @@
 	<!--[if lte IE 9]
 		<script src="js/html5.js"></script>
 	<![endif]-->	
-<style>
-	/* Our Service: 3 cards centered */
-	.main-service-list ul {justify-content:center;}
-	.main-service-list ul li .img img {width:100%; height:auto; border-radius:10px;}
-	/* banners: subjects sit on the right, so keep the right side when the image is enlarged */
-	@media (max-width:1680px){ .main-visual .img img {margin-left:-40%;} }
-	@media (max-width:640px){ .main-visual .img img {margin-left:-95%;} .main-visual .txt-box h2 {text-shadow:0 2px 12px rgba(0,10,40,.6);} }
-	/* banner with its own text: whole image is the link */
-	.main-visual .banner-linked .caption {pointer-events:none;}
-	.main-visual .banner-linked .control {pointer-events:auto;}
-	.main-visual .banner-map {position:relative;} .main-visual .banner-map img {display:block;}
-	.main-visual .banner-map a {position:absolute; left:0; right:0;} .main-visual .banner-map .bm-top {top:0; height:43%;} .main-visual .banner-map .bm-bottom {top:43%; bottom:0;}
-	.main-visual .banner-linked .txt-box h2 {min-height:340px;}
-	@media (max-width:1680px){ .main-visual .banner-linked .img img {margin-left:-27%;} }
-	@media (max-width:640px){ .main-visual .banner-linked .img img {width:100%; max-width:100%; margin-left:0;} .main-visual .banner-linked .txt-box h2 {min-height:44vw;} .main-visual .banner-map .bm-top {height:46%;} .main-visual .banner-map .bm-bottom {top:46%;} }
-	/* EOSA banner link */
-	.main-visual .eosa-banner-btn {display:table; margin-top:22px; padding:12px 26px; border:1px solid rgba(255,255,255,.8); color:#fff; font-size:17px; font-weight:500;}
-	.main-visual .eosa-banner-btn:hover {background:#fff; color:#0d1b3d;}
-	@media (max-width:640px){ .main-visual .eosa-banner-btn {margin-top:12px; padding:8px 16px; font-size:14px;} }
-</style>
 </head>
 <body id="main">
 <div id="skipToContent">
@@ -114,21 +96,21 @@
 	<!-- // header -->
     <header id="header">
 		<div class="contain">
-			<h1 class="sitelogo"><a href="index.html">미공</a></h1>		
-			<a href="#menu" class="btn-m-menu"><span>메뉴</span></a><!-- for mobile -->
+			<h1 class="sitelogo"><a href="index.html">아트너컨설팅</a></h1>
 			<div id="gnb">
 				<h2 class="blind">주메뉴</h2>
 				<ul>
-					<li><a href="sub/sub01_01.html">Company</a>
-						<div class="submenu m1">
-							<ul class="m1">
-								<li><a href="sub/sub01_01.html">About us</a></li>
-								<li><a href="sub/sub01_02.html">Our Service</a></li>
-								<li><a href="sub/sub01_03.html">Our Client</a></li>
+					<li><a href="sub/sub01_01.html">회사소개</a>
+						<div class="submenu">
+							<ul class="m2">
+								<li><a href="sub/sub01_01.html">회사 소개</a></li>
+								<li><a href="sub/sub01_02.html">서비스 소개</a></li>
+								<li><a href="sub/sub01_03.html">주요 고객사</a></li>
+								<li><a href="sub/sub06_02.html">오시는 길</a></li>
 							</ul>
 						</div>
 					</li>
-					<li><a href="sub/sub02_01.html">Consulting</a>
+					<li><a href="sub/sub02_01.html">컨설팅 서비스</a>
 						<div class="submenu">
 							<ul class="m2">
 								<li><a href="sub/sub02_01.html">내부감사 품질평가</a></li>
@@ -139,10 +121,10 @@
 							</ul>
 						</div>
 					</li>
-					<li><a href="sub/sub03_01.html">Edu & Certi</a>
+					<li><a href="sub/sub03_01.html">교육·자격인증</a>
 						<div class="submenu">
 							<ul class="m2">
-								<li><a href="sub/sub03_01.html">Edu & Certi 소개</a></li>
+								<li><a href="sub/sub03_01.html">교육·자격인증 소개</a></li>
 								<li><a href="sub/sub03_02_03.html">KCIA 내부감사사</a></li>
 								<li><a href="sub/sub03_02.html">ICCP 국제공인전산감사사</a></li>
 								<li><a href="sub/sub03_03_02.html">내부통제 기본과정</a></li>
@@ -151,31 +133,41 @@
 							</ul>
 						</div>
 					</li>
-					<li><a href="sub/sub04_03.html">AI&amp;Digital</a>
+					<li><a href="sub/sub07_01.html">ESG 인증</a>
+						<div class="submenu">
+							<ul class="m2">
+								<li><a href="sub/sub07_01.html">ESG 인증 안내</a></li>
+								<li><a href="sub/sub02_05.html">인권영향평가</a></li>
+							</ul>
+						</div>
+					</li>
+					<li><a href="sub/sub04_03.html">어사(EOSA)</a>
 						<div class="submenu">
 							<ul class="m2">
 								<li class="grp">AI</li>
 								<li><a href="sub/sub04_03.html">EOSA.AI</a></li>
-								<li class="grp">Digital</li>
+								<li class="grp">디지털 감사</li>
 								<li><a href="sub/sub04_01.html">Audit Software</a></li>
 								<li><a href="sub/sub05_01.html">Data Analysis</a></li>
 							</ul>
 						</div>
 					</li>
-					<li><a href="sub/sub06_01.html">Contact</a>
+					<li><a href="sub/sub08_01.html">아트너리서치</a>
 						<div class="submenu">
 							<ul class="m2">
-								<li><a href="sub/sub06_01.html">상담 문의</a></li>
-								<li><a href="sub/sub06_02.html">오시는 길</a></li>
+								<li><a href="sub/sub08_01.html">설문 플랫폼 안내</a></li>
 							</ul>
 						</div>
 					</li>
 				</ul>
 			</div>
-
-			<!-- <a href="#menu" class="btn-m-menu"><span>메뉴</span></a> --><!-- for mobile -->
+			<div class="rn-head-util">
+				<button type="button" class="rn-search-btn" aria-label="사이트 검색"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7.5"/><path d="m20.5 20.5-4.2-4.2"/></svg></button>
+				<a href="sub/sub06_01.html" class="rn-cta">문의하기</a>
+				<a href="#menu" class="btn-m-menu"><span>메뉴</span></a><!-- for mobile -->
+			</div>
 		</div>
-		<div class="submenu-bg"></div>		
+		<div class="submenu-bg"></div>
 	</header>
 	<!-- header //-->
 
@@ -183,7 +175,7 @@
 	<div id="menu" class="mobile-navigation">
 		<div class="wrap">
 			<div class="home">
-				<a href="index.html"><img src="images/common/logo_w.png" alt="(주) 미공"></a></div>
+				<a href="index.html"><img src="images/common/logo_w.png" alt="아트너컨설팅"></a></div>
 			</div>
 			<nav class="nav-menu"></nav>
 			<a href="javascript:void(0);" class="close"><span class="blind">닫기</span></a>
@@ -193,235 +185,45 @@
     
 
 <div id="container">
-	<div id="home" class="main-visual section">
-		<div class="main-slider">
-			<div class="items">
-
-
-								<div class="item banner-linked">
-					<div class="img"><div class="banner-map"><picture><source media="(max-width:640px)" srcset="uploaded/banner/main_iccp_m.jpg"><img src="uploaded/banner/main_iccp.jpg" alt="ICCP 국제공인전산감사사 자격취득 과정 · CICS 국제공인내부통제사 자격취득 과정"></picture><a class="bm-top" href="sub/sub03_02.html" aria-label="ICCP 국제공인전산감사사 과정 안내"></a><a class="bm-bottom" href="sub/sub03_05.html" aria-label="CICS 국제공인 내부통제사 과정 안내"></a></div></div>
-					<div class="caption">
-						<div class="con-wrap">
-							<div class="capwrap">
-								<div class="txt-box">
-									<h2></h2>
-									<div class="control"> 
-										<ul class="slick-dots">
-											<li class="slick-active" role="presentation">
-												<button></button>
-											</li>
-											<li class="" role="presentation">
-												<button></button>
-											</li>
-											<li class="" role="presentation">
-												<button></button>
-											</li>
-											<li class="" role="presentation">
-												<button></button>
-											</li>
-											<li class="" role="presentation">
-												<button></button>
-											</li>
-										</ul> 
-									</div> 
-								</div>
-							</div>
-						</div>
-					</div>
+	<section class="rn-hero">
+		<div class="contain">
+			<div class="txt">
+				<span class="rn-badge">사람과 조직, 그리고 지속가능한 성장</span>
+				<h2>아트너컨설팅</h2>
+				<p>조직의 성장과 변화, 지속가능한 가치를 만드는 <br>통합 컨설팅 파트너입니다.</p>
+				<div class="btns">
+					<a href="sub/sub06_01.html" class="rn-btn primary">컨설팅 문의하기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+					<a href="sub/sub01_02.html" class="rn-btn line">서비스 자세히 보기</a>
 				</div>
-				<div class="item">
-					<div class="img"><img src="uploaded/banner/main_review.jpg" alt=""></div>
-					<div class="caption">
-						<div class="con-wrap">
-							<div class="capwrap">
-								<div class="txt-box">
-									<h2>Maximize efficiency, <br />
-minimize waste <br />
-with our approach</h2>
-									<div class="control"> 
-										<ul class="slick-dots">
-											<li class="" role="presentation">
-												<button></button>
-											</li>
-											<li class="slick-active" role="presentation">
-												<button></button>
-											</li>
-											<li class="" role="presentation">
-												<button></button>
-											</li>
-											<li class="" role="presentation">
-												<button></button>
-											</li>
-											<li class="" role="presentation">
-												<button></button>
-											</li>
-										</ul> 
-									</div> 
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
-				<div class="item">
-					<div class="img"><img src="uploaded/banner/main_control.jpg" alt=""></div>
-					<div class="caption">
-						<div class="con-wrap">
-							<div class="capwrap">
-								<div class="txt-box">
-									<h2>Elevate your team's skills <br />
-with our training</h2>
-									<div class="control"> 
-										<ul class="slick-dots">
-											<li class="" role="presentation">
-												<button></button>
-											</li>
-											<li class="" role="presentation">
-												<button></button>
-											</li>
-											<li class="slick-active" role="presentation">
-												<button></button>
-											</li>
-											<li class="" role="presentation">
-												<button></button>
-											</li>
-											<li class="" role="presentation">
-												<button></button>
-											</li>
-										</ul> 
-									</div> 
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
-				<div class="item">
-					<div class="img"><img src="uploaded/banner/main_data.jpg" alt=""></div>
-					<div class="caption">
-						<div class="con-wrap">
-							<div class="capwrap">
-								<div class="txt-box">
-									<h2>Efficient and accurate <br />
-audit software</h2>
-									<div class="control"> 
-										<ul class="slick-dots">
-											<li class="" role="presentation">
-												<button></button>
-											</li>
-											<li class="" role="presentation">
-												<button></button>
-											</li>
-											<li class="" role="presentation">
-												<button></button>
-											</li>
-											<li class="slick-active" role="presentation">
-												<button></button>
-											</li>
-											<li class="" role="presentation">
-												<button></button>
-											</li>
-										</ul> 
-									</div> 
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
-				<div class="item">
-					<div class="img"><img src="uploaded/banner/eosa_main.jpg" alt=""></div>
-					<div class="caption">
-						<div class="con-wrap">
-							<div class="capwrap">
-								<div class="txt-box">
-									<h2>From Audit Cases <br />
-to Actionable Assurance <br />
-EOSA.AI</h2>
-									<a href="sub/sub04_03.html" class="eosa-banner-btn">EOSA.AI 알아보기 →</a>
-									<div class="control"> 
-										<ul class="slick-dots">
-											<li class="" role="presentation">
-												<button></button>
-											</li>
-											<li class="" role="presentation">
-												<button></button>
-											</li>
-											<li class="" role="presentation">
-												<button></button>
-											</li>
-											<li class="" role="presentation">
-												<button></button>
-											</li>
-											<li class="slick-active" role="presentation">
-												<button></button>
-											</li>
-										</ul> 
-									</div> 
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
-								
-				<!-- <div class="item"> -->
-				<!-- 	<div class="img"><img src="images/main/visual2.jpg" alt=""></div> -->
-				<!-- 	<div class="caption"> -->
-				<!-- 		<div class="con-wrap"> -->
-				<!-- 			<div class="capwrap"> -->
-				<!-- 				<div class="txt-box"> -->
-				<!-- 					<h2>Expand your Audit <br> Analytics Landscape</h2> -->
-				<!-- 					<div class="control">  -->
-				<!-- 						<ul class="slick-dots">
-											<li class="" role="presentation">
-												<button></button>
-											</li>
-											<li class="" role="presentation">
-												<button></button>
-											</li>
-											<li class="" role="presentation">
-												<button></button>
-											</li>
-											<li class="" role="presentation">
-												<button></button>
-											</li>
-										</ul>  -->
-				<!-- 					</div>  -->
-				<!-- 				</div> -->
-				<!-- 			</div> -->
-				<!-- 		</div> -->
-				<!-- 	</div> -->
-				<!-- </div> -->
-	
 			</div>
+			<div class="visual"><img src="images/main/hero-team.webp" width="820" height="416" alt="노트북 화면을 함께 보며 이야기하는 아트너컨설팅 컨설턴트들"></div>
 		</div>
-	</div> 
-	<div class="contain">
-		<div class="main-service">
-			<div class="main-tit">
-				<h3>Our Service</h3>
+		<nav class="rn-quick contain" aria-label="주요 서비스 바로가기">
+			<ul>
+				<li><a href="sub/sub02_01.html"><span class="rn-ico bg-purple c-purple"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"/><path d="m21 3 1 11h-2"/><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"/><path d="M3 4h8"/></svg></span><span>경영·조직 컨설팅</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="chev"><path d="m9 6 6 6-6 6"/></svg></a></li>
+				<li><a href="sub/sub03_01.html"><span class="rn-ico bg-purple c-purple"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4 1.5 9 12 14l10.5-5z" fill="currentColor" stroke="none"/><path d="M6 11.5v4.3c3.6 2.8 8.4 2.8 12 0v-4.3L12 14.4z" fill="currentColor" stroke="none" opacity=".75"/><path d="M21 9.6v5.2"/></svg></span><span>교육·자격인증</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="chev"><path d="m9 6 6 6-6 6"/></svg></a></li>
+				<li><a href="sub/sub07_01.html"><span class="rn-ico bg-green c-green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 3.5C9 3.5 4 9 4 15.2c0 1.4.3 2.6.8 3.6C6 13.5 10 10 15 8.5c-4.2 2.4-7.4 6-9 10.8 1.1.8 2.5 1.2 4.1 1.2 7 0 11.4-6 11.4-13.6 0-1.2-.4-2.4-1-3.4z" fill="currentColor" stroke="none"/></svg></span><span>ESG 인증</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="chev"><path d="m9 6 6 6-6 6"/></svg></a></li>
+				<li><a href="sub/sub04_03.html"><span class="rn-ico bg-blue c-blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 8V4.5"/><circle cx="12" cy="3.6" r="1.2" fill="currentColor"/><circle cx="9" cy="13.5" r="1.3" fill="currentColor" stroke="none"/><circle cx="15" cy="13.5" r="1.3" fill="currentColor" stroke="none"/><path d="M9.5 17h5M2 13v3M22 13v3"/></svg></span><span>어사(EOSA) <br>AI 서비스</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="chev"><path d="m9 6 6 6-6 6"/></svg></a></li>
+				<li><a href="sub/sub08_01.html"><span class="rn-ico bg-orange c-orange"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="13" width="4.5" height="8" rx="1.2" fill="currentColor" stroke="none" opacity=".75"/><rect x="9.75" y="8.5" width="4.5" height="12.5" rx="1.2" fill="currentColor" stroke="none"/><rect x="16.5" y="3" width="4.5" height="18" rx="1.2" fill="currentColor" stroke="none"/></svg></span><span>아트너리서치 <br>설문 플랫폼</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="chev"><path d="m9 6 6 6-6 6"/></svg></a></li>
+			</ul>
+		</nav>
+	</section>
+	<section class="rn-services">
+		<div class="contain">
+			<div class="head">
+				<span class="rn-label">서비스</span>
+				<h3>아트너컨설팅의 <br>주요 서비스를 만나보세요</h3>
+				<p>경영, 교육, ESG, AI, 리서치까지 <br>조직의 다양한 과제를 함께 해결합니다.</p>
 			</div>
-			<div class="main-service-list">
-				<ul>
-					<li>
-						<a href="sub/sub02_01.html">
-							<div class="img"><img src="images/main/main-service-consulting.jpg" alt="Consulting"></div>
-							<div class="tit">Consulting</div>
-						</a>
-					</li>
-					<li>
-						<a href="sub/sub03_01.html">
-							<div class="img"><img src="images/main/main-service-edu.jpg" alt="Edu &amp; Certi"></div>
-							<div class="tit">Edu & Certi</div>
-						</a>
-					</li>
-					<li>
-						<a href="sub/sub04_03.html">
-							<div class="img"><img src="images/main/main-service-aidigital.jpg" alt="AI&amp;Digital"></div>
-							<div class="tit">AI&amp;Digital</div>
-						</a>
-					</li>
-				</ul>
-			</div>
+			<ul>
+				<li class="s-purple"><a href="sub/sub02_01.html"><span class="ic c-purple"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="7.5" r="3" fill="currentColor" stroke="none"/><circle cx="5.5" cy="9" r="2.3" fill="currentColor" stroke="none"/><circle cx="18.5" cy="9" r="2.3" fill="currentColor" stroke="none"/><path d="M6.5 19.5c0-3.2 2.5-5.6 5.5-5.6s5.5 2.4 5.5 5.6z" fill="currentColor" stroke="none"/><path d="M1.5 18.5c0-2.6 1.8-4.5 4-4.5 1 0 1.9.3 2.6.9-1.2 1-2 2.3-2.3 3.6z" fill="currentColor" stroke="none"/><path d="M22.5 18.5c0-2.6-1.8-4.5-4-4.5-1 0-1.9.3-2.6.9 1.2 1 2 2.3 2.3 3.6z" fill="currentColor" stroke="none"/></svg></span><strong>컨설팅 서비스</strong><span class="desc">조직의 진단부터 실행까지, <br>맞춤형 컨설팅을 제공합니다.</span><span class="go c-purple"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></span></a></li>
+				<li class="s-orange"><a href="sub/sub03_01.html"><span class="ic c-orange"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4 1.5 9 12 14l10.5-5z" fill="currentColor" stroke="none"/><path d="M6 11.5v4.3c3.6 2.8 8.4 2.8 12 0v-4.3L12 14.4z" fill="currentColor" stroke="none" opacity=".75"/><path d="M21 9.6v5.2"/></svg></span><strong>교육·자격인증</strong><span class="desc">실무에 바로 적용하는 <br>교육과 전문 자격인증을 <br>운영합니다.</span><span class="go c-orange"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></span></a></li>
+				<li class="s-green"><a href="sub/sub07_01.html"><span class="ic c-green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 3.5C9 3.5 4 9 4 15.2c0 1.4.3 2.6.8 3.6C6 13.5 10 10 15 8.5c-4.2 2.4-7.4 6-9 10.8 1.1.8 2.5 1.2 4.1 1.2 7 0 11.4-6 11.4-13.6 0-1.2-.4-2.4-1-3.4z" fill="currentColor" stroke="none"/></svg></span><strong>ESG 인증</strong><span class="desc">지속가능한 경영을 위한 <br>ESG 인증 서비스를 <br>지원합니다.</span><span class="go c-green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></span></a></li>
+				<li class="s-blue"><a href="sub/sub04_03.html"><span class="ic c-blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 8V4.5"/><circle cx="12" cy="3.6" r="1.2" fill="currentColor"/><circle cx="9" cy="13.5" r="1.3" fill="currentColor" stroke="none"/><circle cx="15" cy="13.5" r="1.3" fill="currentColor" stroke="none"/><path d="M9.5 17h5M2 13v3M22 13v3"/></svg></span><strong>어사(EOSA)</strong><span class="desc">업무 효율과 성과 향상을 돕는 <br>AI 서비스를 제공합니다.</span><span class="go c-blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></span></a></li>
+				<li class="s-pink"><a href="sub/sub08_01.html"><span class="ic c-pink"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="13" width="4.5" height="8" rx="1.2" fill="currentColor" stroke="none" opacity=".75"/><rect x="9.75" y="8.5" width="4.5" height="12.5" rx="1.2" fill="currentColor" stroke="none"/><rect x="16.5" y="3" width="4.5" height="18" rx="1.2" fill="currentColor" stroke="none"/></svg></span><strong>아트너리서치</strong><span class="desc">정확한 의견 수집과 분석을 위한 <br>설문 플랫폼을 제공합니다.</span><span class="go c-pink"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></span></a></li>
+			</ul>
 		</div>
-	</div>
+	</section>
 	<div class="main-customer" style="background-image:url('images/main/main-customer.jpg');">
 		<div class="contain">
 			<div class="main-tit">
