@@ -219,3 +219,82 @@ body {font-family:'Pretendard','Noto Sans KR',sans-serif;}
 
 /* breadcrumb bar: purple theme */
 .path-wrap .inner {background:rgba(78,56,168,.88);}
+
+/* ---------- sub hero (light, e.g. Contact) ---------- */
+.rn-subhero {position:relative; overflow:hidden; background:linear-gradient(180deg,#fdf7f6,#fcf6f9); padding:40px 0 34px;}
+.rn-subhero:before {content:""; position:absolute; left:-120px; top:90px; width:220px; height:300px; border-radius:50%; background:#e3f4f1; opacity:.8;}
+.rn-subhero:after {content:""; position:absolute; right:-110px; top:150px; width:200px; height:260px; border-radius:50%; background:#efe8fb;}
+#sub .rn-subhero .contain, .rn-subhero .contain {position:relative; z-index:1; max-width:1480px; display:flex; align-items:center; gap:40px;}
+.rn-subhero .txt {flex:0 0 41%; padding-left:30px;}
+.rn-subhero .rn-badge {font-size:26px; font-weight:700; padding:8px 24px;}
+.rn-subhero h2 {margin:18px 0 18px; font-size:56px; white-space:nowrap; font-weight:800; line-height:1.15; letter-spacing:-.04em; color:var(--rn-ink);}
+.rn-subhero p {font-size:21px; line-height:1.6; color:var(--rn-text);}
+.rn-subhero .btns {display:flex; flex-wrap:wrap; gap:20px; margin-top:32px;}
+.rn-subhero .rn-btn {height:58px; padding:0 52px;}
+.rn-subhero .visual {flex:1; position:relative;}
+.rn-subhero .visual:before {content:""; position:absolute; left:-6%; top:0; width:32%; aspect-ratio:1; border-radius:50%; background:#f1e6fb;}
+.rn-subhero .visual img {position:relative; display:block; width:100%; height:auto;}
+.rn-btn svg[stroke-width="0"] {width:22px; height:22px;}
+/* light breadcrumb + underlined title on pages with the light sub hero */
+#sub .rn-subhero ~ .container-line .path-wrap {margin:28px auto 50px; max-width:1420px; padding:0 30px;}
+#sub .rn-subhero ~ .container-line .path-wrap .inner {max-width:none; background:#f1edfc; border-radius:12px;}
+#sub .rn-subhero ~ .container-line .path-wrap .home,
+#sub .rn-subhero ~ .container-line .path-wrap .part > a,
+#sub .rn-subhero ~ .container-line .path-wrap .part:after {border-color:#ddd6f3;}
+#sub .rn-subhero ~ .container-line .path-wrap .part:after {background:#ddd6f3;}
+#sub .rn-subhero ~ .container-line .path-wrap .home a {height:56px; filter:brightness(0) saturate(100%) invert(18%) sepia(12%) saturate(1200%) hue-rotate(205deg);}
+#sub .rn-subhero ~ .container-line .path-wrap .part > a {height:56px; line-height:56px; color:var(--rn-ink); font-family:inherit; font-size:18px;}
+#sub .rn-subhero ~ .container-line .path-wrap .part > a:after {filter:brightness(0) opacity(.55);}
+#sub .rn-subhero ~ .container-line .path-wrap .part ul {top:57px; border-radius:0 0 12px 12px; overflow:hidden;}
+#sub .rn-subhero ~ .container-line .sub-title h2 {position:relative; padding-bottom:18px; color:var(--rn-ink); font-weight:800;}
+#sub .rn-subhero ~ .container-line .sub-title h2:after {content:""; position:absolute; left:50%; bottom:0; width:74px; height:5px; margin-left:-37px; border-radius:3px; background:#b8a6ee;}
+
+/* ---------- 오시는 길: map + info cards ---------- */
+.rn-loc {display:grid; grid-template-columns:1fr 1.25fr; gap:36px; align-items:start; max-width:1420px; margin:0 auto 90px; padding:0 30px;}
+.rn-loc-map {margin:0 !important; padding:8px; border-radius:22px; background:#fff; box-shadow:0 10px 30px rgba(60,40,110,.08); height:396px; overflow:hidden;
+	background-image:linear-gradient(135deg,#f6f4fb 25%,transparent 25%,transparent 50%,#f6f4fb 50%,#f6f4fb 75%,transparent 75%); background-size:28px 28px;}
+.rn-loc-map .root_daum_roughmap {width:100% !important; border-radius:16px; overflow:hidden;}
+.rn-loc-map .root_daum_roughmap .wrap_map {height:380px !important;}
+.rn-loc-map .root_daum_roughmap .cont {display:none;}
+.rn-loc-info {display:flex; flex-direction:column; padding:22px 28px 26px; border:1px solid var(--rn-line); border-radius:22px; background:#fff;}
+.rn-loc-info ul {flex:1;}
+.rn-loc-info li {display:flex; align-items:center; gap:16px; padding:18px 8px; border-bottom:1px solid var(--rn-line);}
+.rn-loc-info li:last-child {border-bottom:0;}
+.rn-loc-info .ic {flex:none; width:46px; height:46px; border-radius:50%; background:var(--rn-primary-soft); color:var(--rn-primary); display:flex; align-items:center; justify-content:center;}
+.rn-loc-info .ic svg {width:22px; height:22px;}
+.rn-loc-info strong {flex:0 0 100px; font-size:19px; font-weight:700; color:var(--rn-ink);}
+.rn-loc-info .v {font-size:17px; line-height:1.6; color:var(--rn-text); word-break:keep-all;}
+.rn-loc-info .v small {color:var(--rn-muted); font-size:.9em;}
+.rn-loc-info .v a {color:inherit;}
+.rn-loc-info .rn-btn {align-self:flex-end; margin-top:16px; flex:none;}
+.rn-btn-sm {height:52px; padding:0 30px; font-size:17px;}
+
+@media (max-width:1200px){
+	.rn-subhero h2 {white-space:normal;}
+	.rn-subhero .contain {flex-direction:column; align-items:stretch;}
+	.rn-subhero .txt {flex:none; padding-left:0;}
+	.rn-subhero .visual {max-width:720px; width:100%; margin:0 auto;}
+	.rn-loc {grid-template-columns:1fr;}
+}
+@media (max-width:640px){
+	.rn-subhero {padding:26px 0 24px;}
+	.rn-subhero .contain {padding:0 16px; gap:22px;}
+	.rn-subhero .rn-badge {font-size:16px; padding:6px 16px;}
+	.rn-subhero h2 {font-size:30px; margin:14px 0 10px; white-space:normal;}
+	.rn-subhero p {font-size:15px;}
+	.rn-subhero p br {display:none;}
+	.rn-subhero .btns {gap:10px; margin-top:20px;}
+	.rn-subhero .rn-btn {flex:1; height:50px; padding:0 12px; font-size:15px;}
+	#sub .rn-subhero ~ .container-line .path-wrap {padding:0 16px; margin:18px auto 30px;}
+	#sub .rn-subhero ~ .container-line .path-wrap .part {min-width:0; flex:1;}
+	#sub .rn-subhero ~ .container-line .path-wrap .part > a {font-size:15px; height:48px; line-height:48px;}
+	#sub .rn-subhero ~ .container-line .path-wrap .home a {height:48px; width:48px;}
+	.rn-loc {padding:0 16px; gap:16px; margin-bottom:50px;}
+	.rn-loc-map {height:276px;} .rn-loc-map .root_daum_roughmap .wrap_map {height:260px !important;}
+	.rn-loc-info {padding:10px 16px 18px;}
+	.rn-loc-info li {gap:12px; padding:14px 0; flex-wrap:wrap;}
+	.rn-loc-info .ic {width:38px; height:38px;}
+	.rn-loc-info strong {flex:0 0 auto; font-size:16px;}
+	.rn-loc-info .v {flex:1 1 100%; padding-left:50px; font-size:15px;}
+	.rn-loc-info .rn-btn {align-self:stretch;}
+}

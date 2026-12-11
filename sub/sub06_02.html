@@ -182,13 +182,21 @@
 		</div>
 	<!-- </div> -->
 	<div class="mobile-overlay"></div>
-    <div class="sub-visual bg6">
-	<div class="cell">
-		<div class="in">	
-			<h2>Contact</h2>
+    <section class="rn-subhero">
+	<div class="contain">
+		<div class="txt">
+			<span class="rn-badge">Contact</span>
+			<h2>문의하기 · 오시는 길</h2>
+			<p>아트너컨설팅에 궁금한 점이나 상담이 필요하시면 <br>언제든지 문의해 주세요.</p>
+			<div class="btns">
+				<a href="../sub/sub06_01.html" class="rn-btn primary">문의하기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+				<a href="../sub/sub06_02.html" class="rn-btn line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21.5s-7-6.1-7-11.6a7 7 0 0 1 14 0c0 5.5-7 11.6-7 11.6z" fill="currentColor" stroke="none"/><circle cx="12" cy="9.8" r="2.6" fill="#fff" stroke="none"/></svg> 오시는 길 보기</a>
+			</div>
 		</div>
+		<div class="visual"><img src="../images/sub/contact-hero.webp" width="781" height="338" alt="메일·전화·말풍선 아이콘이 새겨진 나무 블록"></div>
 	</div>
-</div>
+</section>
+
 
 <div class="container-line">
 	<div id="container">
@@ -222,7 +230,8 @@
 			</div>
 			<div class="real-cont">
 				<!--// content -->	
-				<div class="map">
+				<div class="rn-loc">
+					<div class="map rn-loc-map">
 					<!-- * 카카오맵 - 지도퍼가기 -->
 					<!-- 1. 지도 노드 -->
 					<div id="daumRoughmapContainer1678855406559" class="root_daum_roughmap root_daum_roughmap_landing"></div>
@@ -238,38 +247,19 @@
 						new daum.roughmap.Lander({
 							"timestamp" : "1678855406559",
 							"key" : "2e3hy",
-							"mapWidth" : "1200",
-							"mapHeight" : "500"
+							"mapWidth" : "640",
+							"mapHeight" : "380"
 						}).render();
 					</script>
 				</div>
-				<div class="location">
-					<dl>
-						<dt>
-							<div class="img"><img src="../images/sub/loc.png" alt=""></div>
-						</dt>
-						<dd><strong>서울특별시 금천구 디지털로 121 에이스가산타워 16층 1604호</strong></dd>
-					</dl>
-					<dl>
-						<dt>
-							<div class="img"><img src="../images/sub/tel.png" alt=""></div>
-						</dt>
-						<dd>
-							<span class="txt-wrap"><strong>대표전화 </strong>070-4489-7241</span>
-							<span class="txt-wrap"><strong>FAX  </strong>02-420-7243</span>
-						</dd>
-					</dl>
-					<dl class="last">
-						<dt>
-							<div class="img"><img src="../images/sub/subway.png" alt=""></div>
-						</dt>
-						<dd>
-							<div class="dd-wrap">
-								<span class="txt-wrap"><strong>지하철로 오시는 길 </strong></span>
-							</div>
-							<div class="sub-wrap"><span>1,7호선</span>가산디지털단지역 5번 출구 도보 5분 </div>
-						</dd>
-					</dl>
+				<div class="rn-loc-info">
+						<ul>
+							<li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21.5s-7-6.1-7-11.6a7 7 0 0 1 14 0c0 5.5-7 11.6-7 11.6z"/><circle cx="12" cy="9.8" r="2.4"/></svg></span><strong>주소</strong><span class="v">서울특별시 금천구 디지털로 121<br>에이스가산타워 16층 1604호 <small>(우 08505)</small></span></li>
+							<li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14M9 14.5h.01M15 14.5h.01M8 21l2-4M16 21l-2-4"/></svg></span><strong>대중교통</strong><span class="v">1·7호선 가산디지털단지역 5번 출구 도보 5분</span></li>
+							<li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 1.1 4.2 2 2 0 0 1 3.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L7 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span><strong>연락처</strong><span class="v">대표전화 <a href="tel:07044897241">070-4489-7241</a><br>FAX 02-420-7243</span></li>
+						</ul>
+						<a href="https://map.kakao.com/?q=%EC%97%90%EC%9D%B4%EC%8A%A4%EA%B0%80%EC%82%B0%ED%83%80%EC%9B%8C" target="_blank" rel="noopener" class="rn-btn line rn-btn-sm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21.5s-7-6.1-7-11.6a7 7 0 0 1 14 0c0 5.5-7 11.6-7 11.6z" fill="currentColor" stroke="none"/><circle cx="12" cy="9.8" r="2.6" fill="#fff" stroke="none"/></svg> 지도에서 보기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+					</div>
 				</div>
 				<!-- content //-->
 			</div>
