@@ -1,0 +1,111 @@
+@charset "utf-8";
+/* sub02_04 내부통제 평가·인증 (시안 A안) — .rn-v2.p-ic 범위 */
+
+.p-ic > section {margin-bottom:64px;}
+.p-ic > .rn-h2 {margin-bottom:28px;}
+
+/* 인용 상자: 가운데 정렬 + 닫는 따옴표 */
+.p-ic .rn-quote {text-align:center; padding:30px 110px; font-size:18px; font-weight:600;}
+.p-ic .rn-quote:before {content:"\201C"; left:40px; top:50%; transform:translateY(-38%); color:#b9a9ee;}
+.p-ic .rn-quote:after {content:"\201D"; position:absolute; right:40px; top:50%; transform:translateY(-38%); font-family:Georgia,serif; font-size:84px; line-height:1; color:#b9a9ee; font-weight:700;}
+.p-ic .rn-quote:before, .p-ic .rn-quote:after {transform:translateY(-30%);}
+
+/* 소제목 (아이콘 + 보라 글자 + 밑줄) */
+.p-ic .ic-blk {margin-top:40px;}
+.p-ic .ic-blk:first-child {margin-top:0;}
+.p-ic .ic-h3 {position:relative; padding:0 0 12px 32px; margin-bottom:16px; border-bottom:1px solid #e4def7; font-size:24px; font-weight:800; color:#3b2aa8; letter-spacing:-.03em; line-height:1.3;}
+.p-ic .ic-h3:before {content:""; position:absolute; left:0; top:4px; width:22px; height:22px; background:url('../../images/sub/doc-tit.png') 50% 50%/contain no-repeat;}
+.p-ic .ic-tx {padding-left:32px; font-size:17px; line-height:1.8; color:var(--rn-text); letter-spacing:-.02em;}
+
+/* 평가 모델 */
+.p-ic .ic-model {margin:24px auto 0; max-width:640px; text-align:center;}
+.p-ic .ic-model img {display:block; width:100%; height:auto;}
+.p-ic .ic-model figcaption {margin-top:16px; font-size:16px; color:var(--rn-text);}
+
+/* 설명 상자 */
+.p-ic .ic-box {margin-top:44px; padding:28px 34px; border:1px solid #d9d0f5; border-radius:16px; background:#fff; box-shadow:0 6px 20px rgba(60,40,140,.05);}
+.p-ic .ic-box h4 {position:relative; padding-left:16px; margin-bottom:12px; font-size:22px; font-weight:800; color:#3b2aa8; letter-spacing:-.03em; line-height:1.3;}
+.p-ic .ic-box h4:before {content:""; position:absolute; left:0; top:.18em; bottom:.14em; width:4px; border-radius:2px; background:var(--rn-primary);}
+.p-ic .ic-box p {font-size:17px; line-height:1.8; color:var(--rn-text); letter-spacing:-.02em;}
+
+/* 국제내부통제경영인증 제목 */
+.p-ic .rn-h2.left {color:#3b2aa8; font-size:30px; gap:30px; margin-bottom:24px;}
+.p-ic #certification .rn-quote {margin-bottom:40px;}
+
+/* 인증 기준: COSO 5대 구성요소 */
+.p-ic .ic-coso {display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:4px; margin-top:20px;}
+.p-ic .ic-coso li {display:flex; flex-direction:column; align-items:center; justify-content:center; min-height:84px; padding:12px 8px; border-radius:8px; background:linear-gradient(180deg,#6447d6 0%,#4f33c2 100%); color:#fff; text-align:center; box-shadow:0 6px 16px rgba(80,50,190,.18);}
+.p-ic .ic-coso strong {font-size:18px; font-weight:700; letter-spacing:-.03em;}
+.p-ic .ic-coso span {margin-top:4px; font-size:13.5px; opacity:.85; letter-spacing:-.01em;}
+
+/* 인증 절차 */
+.p-ic .ic-steps {display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:18px; margin-top:20px;}
+.p-ic .ic-steps li {padding:22px 22px 24px; border:1px solid #ddd5f6; border-radius:14px; background:#fff; box-shadow:0 6px 18px rgba(60,40,140,.05);}
+.p-ic .ic-steps .n {display:block; font-size:24px; font-weight:800; color:#3b2aa8; font-family:'Pretendard',sans-serif; line-height:1.2;}
+.p-ic .ic-steps strong {display:block; margin:6px 0 10px; font-size:18px; font-weight:800; color:var(--rn-ink); letter-spacing:-.03em;}
+.p-ic .ic-steps p {font-size:15px; line-height:1.65; color:var(--rn-text); letter-spacing:-.02em;}
+
+/* 기대 효과 */
+.p-ic .ic-eff {display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:30px; margin-top:20px;}
+.p-ic .ic-eff li {padding:22px 28px; border-radius:12px; background:#f1eefc;}
+.p-ic .ic-eff strong {display:block; margin-bottom:8px; font-size:18px; font-weight:800; color:#3b2aa8; letter-spacing:-.03em;}
+.p-ic .ic-eff p {font-size:15.5px; line-height:1.65; color:var(--rn-text); letter-spacing:-.02em;}
+
+.p-ic .rn-btns {margin-top:44px;}
+
+/* ---------- 태블릿 ---------- */
+@media (max-width:1100px){
+	.p-ic .rn-quote {padding:28px 80px;}
+	.p-ic .rn-quote br, .p-ic .ic-tx br, .p-ic .ic-box p br {display:none;}
+	.p-ic .ic-coso strong {font-size:16px;}
+	.p-ic .ic-coso span {font-size:12px;}
+	.p-ic .ic-steps {grid-template-columns:repeat(2,minmax(0,1fr));}
+	.p-ic .ic-eff {gap:16px;}
+	.p-ic .ic-eff li {padding:20px;}
+	.p-ic .ic-eff p br {display:none;}
+}
+
+/* ---------- 모바일 ---------- */
+@media (max-width:640px){
+	.p-ic > section {margin-bottom:40px;}
+	.p-ic > .rn-h2 {margin-bottom:18px;}
+	.p-ic .rn-quote {padding:18px 42px; font-size:14px; line-height:1.7;}
+	.p-ic .rn-quote:before {left:12px; font-size:48px;}
+	.p-ic .rn-quote:after {right:12px; font-size:48px;}
+	.p-ic .ic-blk {margin-top:26px;}
+	.p-ic .ic-h3 {font-size:17px; padding:0 0 8px 24px; margin-bottom:10px;}
+	.p-ic .ic-h3:before {width:16px; height:16px; top:3px;}
+	.p-ic .ic-tx {padding-left:0; font-size:14px; line-height:1.7;}
+	.p-ic .ic-model {margin-top:14px;}
+	.p-ic .ic-model figcaption {font-size:13px; margin-top:10px;}
+	.p-ic .ic-box {margin-top:26px; padding:18px 18px;}
+	.p-ic .ic-box h4 {font-size:16px; padding-left:12px; margin-bottom:8px;}
+	.p-ic .ic-box h4:before {width:3px;}
+	.p-ic .ic-box p {font-size:14px; line-height:1.7;}
+	.p-ic .rn-h2.left {font-size:20px; gap:14px; margin-bottom:16px;}
+	.p-ic #certification .rn-quote {margin-bottom:26px;}
+	/* COSO: 세로 5줄 */
+	.p-ic .ic-coso {grid-template-columns:1fr; gap:6px; margin-top:12px;}
+	.p-ic .ic-coso li {flex-direction:row; flex-wrap:wrap; gap:0 6px; min-height:0; padding:10px 12px; border-radius:6px;}
+	.p-ic .ic-coso strong {font-size:14.5px;}
+	.p-ic .ic-coso span {margin-top:0; font-size:12px;}
+	/* 절차: 번호 목록 */
+	.p-ic .ic-steps {grid-template-columns:1fr; gap:8px; margin-top:12px;}
+	.p-ic .ic-steps li {display:flex; align-items:flex-start; gap:14px; padding:12px 14px; border-radius:10px; box-shadow:none;}
+	.p-ic .ic-steps .n {flex:none; width:30px; font-size:19px; line-height:1.35;}
+	.p-ic .ic-steps strong {margin:0 0 3px; font-size:15px;}
+	.p-ic .ic-steps p {font-size:13px; line-height:1.55;}
+	.p-ic .ic-steps p br {display:none;}
+	/* 기대 효과 */
+	.p-ic .ic-eff {grid-template-columns:1fr; gap:8px; margin-top:12px;}
+	.p-ic .ic-eff li {padding:14px 16px; border-radius:10px;}
+	.p-ic .ic-eff strong {font-size:15px; margin-bottom:4px;}
+	.p-ic .ic-eff p {font-size:13px; line-height:1.55;}
+	.p-ic .rn-btns {flex-direction:column; align-items:center; gap:10px; margin-top:28px;}
+	.p-ic .rn-btns .rn-pill {width:240px; justify-content:center;}
+}
+
+/* 모바일 배너: 방패가 오른쪽에 보이도록 위치 조정 (이 페이지 전용 파일) */
+@media (max-width:640px){
+	#sub .sub-visual.rn-hero {background-position:0 0, -20px center, 0 0;}
+}

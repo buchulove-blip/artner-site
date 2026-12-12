@@ -43,6 +43,7 @@
 	<link rel="stylesheet" type="text/css" href="../css/reponsive.css">
 	<link rel="stylesheet" type="text/css" href="../css/renew.css">
 	<link rel="stylesheet" type="text/css" href="../css/rn-v2.css">
+	<link rel="stylesheet" type="text/css" href="../css/v2/sub03_01_02.css">
 	
 	<script type="text/javascript" src="../js/jquery-1.11.1.min.js"></script>
 	<script type="text/javascript" src="../js/jquery.easing.1.3.js"></script>
@@ -183,10 +184,12 @@
 		</div>
 	<!-- </div> -->
 	<div class="mobile-overlay"></div>
-    <div class="sub-visual bg3">
+        <div class="sub-visual rn-hero cal-hero" style="--hero:url('../images/sub/cal-hero.webp')">
 	<div class="cell">
 		<div class="in">
-			<h2>교육·자격인증</h2>
+			<span class="eyebrow">교육·자격인증</span>
+			<h2>연간교육/자격인증 일정</h2>
+			<p>감사 전문역량과 내부통제 전문성을 높이는 <br>교육·자격인증 프로그램 일정을 안내합니다.</p>
 		</div>
 	</div>
 </div>
@@ -222,12 +225,12 @@
 				</div>
 			</div>
 		</div>
-		<div id="contArea">
+		<div id="contArea" class="rn-notitle">
 			<div class="sub-title">			
 				<h2>연간교육/자격인증 일정</h2>
 			</div>
-			<div class="real-cont">
-				<!--// content -->	
+			<div class="real-cont rn-v2 p-cal">
+				<!--// content -->
 				<link rel="stylesheet" href="../js/fullcalendar/main.css">
 				<script type="text/javascript" src='../js/fullcalendar/popper.2.11.5.min.js'></script>
 				<script type="text/javascript" src='../js/fullcalendar/tippy-6.3.7.umd.min.js'></script>
@@ -265,6 +268,16 @@
 							navLinks: false, // can click day/week names to navigate views
 							editable: false,
 							dayMaxEvents: true, // allow "more" link when too many events
+							aspectRatio: window.innerWidth <= 640 ? 1.15 : 1.75, // 시안 비율에 맞춘 달력 높이
+
+							// 이전·다음 달 날짜와 매월 1일은 "11월 29일"처럼 월을 함께 표시 (모바일에서는 CSS로 월 숨김)
+							dayCellContent: (arg)=>{
+								const d = arg.date;
+								if (arg.isOther || d.getDate() === 1) {
+									return { html: '<span class="cal-d"><span class="cal-m">' + (d.getMonth() + 1) + '월 </span>' + d.getDate() + '일</span>' };
+								}
+								return arg.dayNumberText;
+							},
 
 							events: events,
 
@@ -312,25 +325,66 @@
 					.tippy-box[data-theme~='back'][data-placement^='right'] > .tippy-arrow::before {
 					  border-right:4px solid #888;
 					}
-					.fc-toolbar-chunk > div {display:flex; align-items: center;}
-					.fc-toolbar-chunk > div button {text-indent:-999em; overflow:hidden; border-radius:100% !important;}
-					.fc .fc-toolbar-title {margin:0 40px;}
-					.fc .fc-button-primary {background:#ea5505; width:46px; height:46px; background-repeat:no-repeat; background-position:50% 50%; border:0; text-indent:-999em; overflow:hidden;}
-					.fc .fc-prev-button {background-image:url("../images/bbs/cal_prev.png");}
-					.fc .fc-next-button {background-image:url("../images/bbs/cal_next.png");}
 					.fc-daygrid-dot-event .fc-event-title {font-weight: 400 !important;}
 					.event-bottom {bottom:0 !important;}
-
-					/* 여기 아래 아이콘 부분 목록이나 달력같은 아이콘으로 수정 부탁드립니다 ㅠㅠ.. */
-					.fc-dayGridMonth-button.fc-button {background-image:url("../images/bbs/cal_next.png");}
 					.fc-dayGridMonth-button.fc-button-active { display: none !important;}
 				</style>
 
-				<!-- Calendar -->
-				<p class="rn-cal-note">표시된 달에 등록된 일정이 없으면 <a href="sub06_01.html">문의하기</a> 또는 070-4489-7241로 다음 교육 일정을 문의해 주세요.</p>
-				<div id="calendar">
-					
-				</div>		
+				<div class="cal-layout">
+					<div class="cal-main">
+						<h3 class="rn-h2">연간교육/자격인증 일정</h3>
+						<div class="cal-guide">
+							<span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/><path d="M8 13.5h.01M12 13.5h.01M16 13.5h.01M8 17h.01M12 17h.01M16 17h.01" stroke-width="2.4"/></svg></span>
+							<p>표시된 달에 등록된 일정이 없으면 <a href="sub06_01.html">문의하기</a> 또는 <a href="tel:070-4489-7241" class="tel">070-4489-7241</a>로 <br>다음 교육 일정을 문의해 주세요.</p>
+						</div>
+						<!-- Calendar -->
+						<div id="calendar">
+							
+						</div>
+					</div>
+
+					<aside class="cal-side">
+						<div class="cal-box">
+							<h4><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/><path d="M8 13.5h.01M12 13.5h.01M16 13.5h.01M8 17h.01M12 17h.01M16 17h.01" stroke-width="2.4"/></svg></span>교육 일정 안내</h4>
+							<ul class="cal-dots">
+								<li>연간 교육 및 자격인증 과정의 월별 일정을 확인할 수 있습니다.</li>
+								<li>교육 과정은 수요 및 운영사정에 따라 변경될 수 있습니다.</li>
+								<li>과정별 세부 내용과 신청은 교육·자격인증 메뉴에서 확인하세요.</li>
+							</ul>
+						</div>
+						<div class="cal-box">
+							<h4><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9.5 12 5l10 4.5-10 4.5z"/><path d="M6 11.3V16c0 1.6 2.7 3 6 3s6-1.4 6-3v-4.7"/><path d="M22 9.5V14"/></svg></span>주요 교육·자격인증 과정</h4>
+							<ul class="cal-courses">
+								<li><a href="sub03_02_03.html" class="c1">KCIA 내부감사사</a></li>
+								<li><a href="sub03_02.html" class="c2">ICCP 전산감사사</a></li>
+								<li><a href="sub03_03_02.html" class="c3">내부통제 기본과정</a></li>
+								<li><a href="sub03_04.html" class="c4">AI 리스크통제 전문가</a></li>
+								<li><a href="sub03_05.html" class="c5">CICS 내부통제사</a></li>
+								<li><a href="sub03_05.html" class="c6">CICP 전문내부통제사</a></li>
+							</ul>
+						</div>
+						<a href="sub06_01.html" class="cal-ask">
+							<svg class="mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>
+							<span>교육 일정 문의하기</span>
+							<svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+						</a>
+					</aside>
+
+					<div class="cal-mguide">
+						<div class="cal-mcard">
+							<span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9.5 12 5l10 4.5-10 4.5z"/><path d="M6 11.3V16c0 1.6 2.7 3 6 3s6-1.4 6-3v-4.7"/><path d="M22 9.5V14"/></svg></span>
+							<div class="tx">
+								<h4>교육·자격인증 안내</h4>
+								<p>내부감사, 내부통제, 리스크, AI·디지털 감사 등 실무역량 향상을 위한 교육과 국제 자격인증 과정을 운영합니다.</p>
+								<ul class="cal-checks">
+									<li><strong>대표 교육과정 :</strong> KCIA, ICCP, 내부통제 기본과정 등</li>
+									<li><strong>자격인증 :</strong> CICS, CICP 등 국제공인 인증</li>
+								</ul>
+							</div>
+						</div>
+						<div class="cal-mbtn"><a href="sub06_01.html" class="rn-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>문의하기</a></div>
+					</div>
+				</div>
 				<!-- content //-->
 			</div>
 		</div>

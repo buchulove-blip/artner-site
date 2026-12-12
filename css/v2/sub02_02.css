@@ -1,0 +1,61 @@
+@charset "utf-8";
+/* sub02_02 전략 및 성과관리 체계 (2026-12 시안) */
+
+/* 인트로: 제목 + 인용 */
+.p-sp .sp-intro .rn-h2 {margin-bottom:30px;}
+.p-sp .rn-quote {max-width:1080px; margin:0 auto; padding:34px 140px; text-align:center; background:#f1effa; font-size:20px; line-height:1.7; color:#1d2030;}
+.p-sp .rn-quote:before, .p-sp .rn-quote:after {position:absolute; top:50%; transform:translateY(-50%); font-family:Georgia,serif; font-size:96px; line-height:1; font-weight:700; color:#8c78d8; opacity:.85;}
+.p-sp .rn-quote:before {left:54px; top:calc(50% + 6px);}
+.p-sp .rn-quote:after {content:"\201D"; right:54px; top:calc(50% + 6px);}
+.p-sp > section.sp-intro {margin-bottom:56px;}
+
+/* 서비스 배경 */
+.p-sp .sp-tit {position:relative; padding-left:34px; font-size:26px; font-weight:800; color:#5b43bf; letter-spacing:-.03em; line-height:1.3; margin-bottom:16px;}
+.p-sp .sp-tit:before {content:""; position:absolute; left:0; top:50%; width:24px; height:24px; margin-top:-12px; background:url('../../images/sub/doc-tit.png') 50% 50%/contain no-repeat;}
+.p-sp .sp-tx {padding-left:34px; font-size:17px; line-height:1.85; color:var(--rn-text); letter-spacing:-.02em;}
+.p-sp > section.sp-bg {margin-bottom:56px;}
+
+/* 서비스 카드 */
+.p-sp .sp-tit2 {font-size:26px; font-weight:800; color:#5b43bf; letter-spacing:-.03em; margin-bottom:24px;}
+.p-sp .sp-cards {gap:18px;}
+.p-sp .sp-cards > li {border-color:#e3def2;}
+.p-sp .sp-cards > li {display:block; padding-left:300px; min-height:0;}
+.p-sp .sp-cards .ph {position:absolute; left:0; top:0; width:300px; max-width:none; height:100%; margin:0; border-radius:12px 0 0 12px; object-position:center;}
+.p-sp .sp-cards .bd {min-height:190px; box-sizing:border-box; padding:26px 34px 26px 28px; grid-template-columns:auto minmax(0,1fr); column-gap:18px; row-gap:10px;}
+.p-sp .sp-cards .num {grid-row:1/3; min-width:58px; height:44px; font-size:23px;}
+.p-sp .sp-cards .tit {align-self:center; font-size:22px; color:#1d2030;}
+.p-sp .sp-cards .desc {grid-column:2; font-size:15.5px; line-height:1.75;}
+.p-sp .sp-ic {position:absolute; left:206px; top:50%; z-index:2; display:flex; align-items:center; justify-content:center; width:84px; height:84px; margin-top:-42px; border-radius:50%; background:rgba(58,48,128,.92); border:2px solid rgba(255,255,255,.85); color:#fff; box-shadow:0 6px 16px rgba(20,16,70,.3);}
+.p-sp .sp-ic svg {width:44px; height:44px;}
+
+@media (max-width:1100px){
+	.p-sp .rn-quote {padding:30px 100px;}
+	.p-sp .rn-quote br {display:none;}
+	.p-sp .sp-cards > li {padding-left:240px;}
+	.p-sp .sp-cards .ph {width:240px;}
+	.p-sp .sp-ic {left:150px;}
+}
+
+/* 모바일: 아이콘 | 번호+제목 | 화살표 목록 */
+@media (max-width:640px){
+	.p-sp .sp-intro .rn-h2 {margin-bottom:18px;}
+	.p-sp .rn-quote {padding:20px 18px; font-size:15px; line-height:1.75; font-weight:600;}
+	.p-sp .rn-quote:before, .p-sp .rn-quote:after {display:none;}
+	.p-sp > section.sp-intro, .p-sp > section.sp-bg {margin-bottom:34px;}
+	.p-sp .sp-tit {font-size:19px; padding-left:26px; margin-bottom:10px;}
+	.p-sp .sp-tit:before {width:18px; height:18px; margin-top:-9px;}
+	.p-sp .sp-tx {padding-left:0; font-size:14.5px; line-height:1.75;}
+	.p-sp .sp-tit2 {font-size:19px; margin-bottom:16px;}
+	.p-sp .sp-cards {gap:10px;}
+	.p-sp .sp-cards > li {display:grid; grid-template-columns:66px minmax(0,1fr); padding-left:0; border-radius:12px;}
+	.p-sp .sp-cards .bd {min-height:0;}
+	.p-sp .sp-ic {position:static; grid-column:1; grid-row:1; align-self:stretch; width:auto; height:auto; min-height:70px; margin:0; border-radius:0; border:0; border-right:1px solid #e9e5f4; background:#fff; color:var(--rn-primary); box-shadow:none;}
+	.p-sp .sp-ic {align-items:flex-start; padding-top:20px;}
+	.p-sp .sp-ic svg {width:36px; height:36px;}
+	.p-sp .sp-cards .bd {grid-column:2; grid-row:1; grid-template-columns:minmax(0,1fr) auto; column-gap:10px; padding:12px 14px 12px 16px;}
+	.p-sp .sp-cards .num {grid-column:1; grid-row:1; justify-content:flex-start; min-width:0; height:auto; padding:0; background:none; font-size:16px; line-height:1.2;}
+	.p-sp .sp-cards .tit {grid-column:1; grid-row:2; font-size:16px;}
+	.p-sp .sp-cards .tog {grid-column:2; grid-row:1/3; border:0; color:#1d2030;}
+	.p-sp .sp-cards .tog svg {width:16px; height:16px;}
+	.p-sp .sp-cards .desc {grid-column:1/-1; grid-row:3;}
+}

@@ -1,0 +1,62 @@
+/* 메인 (01) 시안: 짙은 배너 + 배너 하단에 걸친 바로가기 */
+.rn-hero.dark {background:#fff; padding:0 0 10px;}
+.rn-hero.dark:before {content:""; position:absolute; left:0; right:0; top:0; bottom:58px; width:auto; height:auto; border-radius:0; opacity:1; background:#1b1670 url("../../images/main/hero-dark.webp") 50% 0/cover no-repeat;}
+.rn-hero.dark:after {display:none;}
+.rn-hero.dark .contain:not(.rn-quick) {min-height:0; padding-top:44px; padding-bottom:30px; max-width:1200px;}
+.rn-hero.dark .txt {flex:0 0 520px;}
+.rn-hero.dark .visual {display:none;}
+.rn-hero.dark .rn-badge {background:rgba(255,255,255,.16); color:#fff; font-size:16px; padding:8px 18px; backdrop-filter:blur(2px);}
+.rn-hero.dark h2 {color:#fff; font-size:62px; margin:16px 0 14px;}
+.rn-hero.dark p {color:rgba(255,255,255,.92); font-size:20px;}
+.rn-hero.dark .btns {margin-top:26px; gap:16px;}
+.rn-hero.dark .rn-btn {height:50px; padding:0 30px; font-size:17px;}
+.rn-hero.dark .rn-btn.primary {background:#6a4fe0; border:1.5px solid rgba(255,255,255,.55);}
+.rn-hero.dark .rn-btn.line {background:transparent; color:#fff; border-color:rgba(255,255,255,.85);}
+.rn-hero.dark .rn-btn.line:hover {background:rgba(255,255,255,.12);}
+.rn-hero.dark .rn-quick {margin-top:0; max-width:1240px; padding-top:0; padding-bottom:0; min-height:0;}
+.rn-hero.dark .rn-quick a {height:76px; background:#fff; border-color:#ece9f4; box-shadow:0 10px 26px rgba(30,20,90,.12); font-size:17px;}
+.rn-hero.dark .rn-quick .rn-ico {width:52px; height:52px;}
+.rn-hero.dark .rn-quick .rn-ico svg {width:28px; height:28px;}
+.rn-services {padding-top:40px;}
+@media (max-width:1200px){
+	.rn-hero.dark .rn-quick ul {grid-template-columns:repeat(5,1fr);}
+	.rn-hero.dark .rn-quick a {font-size:15px; gap:8px; padding:0 10px; white-space:normal;}
+	.rn-hero.dark .rn-quick .rn-ico {width:40px; height:40px;}
+}
+@media (max-width:1024px){
+	.rn-hero.dark .rn-quick ul {grid-template-columns:repeat(3,1fr);}
+}
+@media (max-width:640px){
+	.rn-hero.dark {padding-bottom:0;}
+	.rn-hero.dark:before {bottom:auto; height:340px; background-image:linear-gradient(90deg,rgba(24,20,100,.55),rgba(24,20,100,0) 70%), url("../../images/main/hero-dark-m.webp"); background-position:0 0, 70% 0; background-size:auto, cover;}
+	.rn-hero.dark .contain:not(.rn-quick) {padding:26px 16px 0; gap:0;}
+	.rn-hero.dark .txt {flex:none;}
+	.rn-hero.dark .rn-badge {font-size:13px; padding:6px 12px;}
+	.rn-hero.dark h2 {font-size:40px; margin:12px 0 10px;}
+	.rn-hero.dark p {font-size:15px; max-width:250px;}
+	.rn-hero.dark .btns {margin-top:18px; gap:8px; flex-wrap:nowrap;}
+	.rn-hero.dark .rn-btn {height:44px; padding:0 16px; font-size:14.5px; gap:6px;}
+	.rn-hero.dark .rn-btn.line {background:#fff; color:var(--rn-primary); border-color:#fff;}
+	.rn-hero.dark .rn-quick {box-sizing:border-box; width:auto; margin:34px 12px 0; padding:10px; background:#fff; border-radius:18px; box-shadow:0 10px 30px rgba(30,20,90,.1);}
+	.rn-hero.dark .rn-quick ul {grid-template-columns:repeat(3,1fr); gap:8px;}
+	.rn-hero.dark .rn-quick li:last-child {grid-column:auto;}
+	.rn-hero.dark .rn-quick a {height:58px; padding:0 6px 0 8px; gap:6px; font-size:12.5px; line-height:1.3; border-radius:12px; box-shadow:0 3px 10px rgba(30,20,90,.06); letter-spacing:-.04em;}
+	.rn-hero.dark .rn-quick .rn-ico {width:30px; height:30px;}
+	.rn-hero.dark .rn-quick .rn-ico svg {width:17px; height:17px;}
+	.rn-hero.dark .rn-quick a .chev {display:none;}
+	.rn-hero.dark .rn-quick a br {display:none;}
+	/* 서비스 카드: 가로 한 줄(넘치면 옆으로 넘김) */
+	.rn-services ul {display:flex; overflow-x:auto; scroll-snap-type:x mandatory; gap:8px; margin:0 -16px; padding:4px 16px 10px; -webkit-overflow-scrolling:touch;}
+	.rn-services li {flex:0 0 31%; scroll-snap-align:start;}
+	.rn-services li a {display:block; min-height:200px; padding:16px 12px 56px;}
+	.rn-services li .ic svg {width:28px; height:28px;}
+	.rn-services li strong {margin:10px 0 8px; font-size:15px;}
+	.rn-services li span.desc {font-size:12.5px; line-height:1.55;}
+	.rn-services li .go {top:auto; bottom:12px; right:12px; margin:0; width:32px; height:32px;}
+	/* 고객사 로고 5열 */
+	.main-customer-list .item-wrap {border-radius:12px; overflow:hidden;}
+	.main-customer-list .item-wrap .item-wraps {width:20%;}
+	.main-customer-list .item-wrap .item-wraps:nth-child(3n) {border-right:0;}
+	.main-customer-list .item-wrap .item-wraps:nth-child(5n) {border-right:1px solid #ddd;}
+	.main-customer-list .item-wrap .item-wraps .img img {min-width:0; min-height:0; width:100%; height:auto;}
+}

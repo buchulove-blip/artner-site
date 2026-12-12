@@ -1,0 +1,41 @@
+@charset "utf-8";
+/* sub01_03 주요 고객사 */
+
+/* 배너: 제목에는 막대 없이, 소개글 왼쪽에만 보라 세로선 */
+.sub-visual.rn-hero.clients-hero .in p {position:relative; padding-left:22px;}
+.sub-visual.rn-hero.clients-hero .in p:before {content:""; position:absolute; left:0; top:.25em; bottom:.25em; width:4px; border-radius:2px; background:#7b5fd6;}
+
+/* 제목 */
+.rn-v2.p-clients .rn-h2 {margin-bottom:30px;}
+.rn-v2.p-clients .rn-h2:before, .rn-v2.p-clients .rn-h2:after {flex-basis:260px;}
+
+/* 분야 탭 (script.js 의 ul.tabs > li 전환 그대로 사용) */
+.rn-v2.p-clients .clients-tabs {display:flex; justify-content:center; gap:12px; margin:0 auto 34px; padding:0; list-style:none;}
+.rn-v2.p-clients .clients-tabs li {flex:0 1 320px;}
+.rn-v2.p-clients .clients-tabs li a {display:flex; align-items:center; justify-content:center; height:48px; padding:0 18px; border:1.5px solid #6a4fd8; border-radius:10px; background:#fff; color:#1b1a4f; font-size:17px; font-weight:700; letter-spacing:-.03em; text-align:center; transition:background .2s, color .2s, box-shadow .2s; box-sizing:border-box;}
+.rn-v2.p-clients .clients-tabs li a:hover {background:#f3effd;}
+.rn-v2.p-clients .clients-tabs li.active a {background:linear-gradient(90deg,#5b3fd0,#7b5fe0); border-color:transparent; color:#fff; box-shadow:0 6px 16px rgba(91,63,208,.28);}
+
+/* 로고 카드 그리드 */
+.rn-v2.p-clients .clients-grid {display:grid; grid-template-columns:repeat(5,1fr); gap:14px; margin:0; padding:6px; list-style:none;}
+.rn-v2.p-clients .clients-grid li {display:flex; align-items:center; justify-content:center; height:80px; background:#fff; border-radius:10px; box-shadow:0 3px 12px rgba(40,30,110,.10); border:1px solid #f0edf8; overflow:hidden; transition:transform .2s, box-shadow .2s;}
+.rn-v2.p-clients .clients-grid li:hover {transform:translateY(-2px); box-shadow:0 8px 20px rgba(40,30,110,.14);}
+.rn-v2.p-clients .clients-grid img {display:block; height:100%; width:auto; max-width:100%; object-fit:contain;}
+
+@media (max-width:1100px){
+	.rn-v2.p-clients .clients-grid {grid-template-columns:repeat(4,1fr);}
+}
+@media (max-width:900px){
+	.rn-v2.p-clients .clients-grid {grid-template-columns:repeat(3,1fr); gap:12px;}
+	.rn-v2.p-clients .clients-tabs li a {font-size:15px;}
+}
+@media (max-width:640px){
+	.sub-visual.rn-hero.clients-hero .in p {padding-left:12px;}
+	.sub-visual.rn-hero.clients-hero .in p:before {width:3px;}
+	.rn-v2.p-clients .rn-h2:before, .rn-v2.p-clients .rn-h2:after {flex-basis:28px;}
+	.rn-v2.p-clients .clients-tabs {flex-direction:column; gap:8px; margin-bottom:22px;}
+	.rn-v2.p-clients .clients-tabs li {flex:none;}
+	.rn-v2.p-clients .clients-tabs li a {height:44px; font-size:15px; border-radius:22px;}
+	.rn-v2.p-clients .clients-grid {grid-template-columns:repeat(2,1fr); gap:10px; padding:4px;}
+	.rn-v2.p-clients .clients-grid li {height:66px; border-radius:8px;}
+}
