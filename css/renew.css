@@ -502,3 +502,55 @@ input[type=checkbox] {width:18px; height:18px; accent-color:var(--rn-primary); v
 	.rn-co-biz li:last-child {grid-column:1/-1;}
 	.rn-co-biz li:last-child .ph img {height:120px;}
 }
+
+/* ---------- 서비스 소개 (sub01_02) ---------- */
+.sub-visual.rn-svhero {background-image:url("../images/sub/service-hero.webp"); background-color:#1b1670; background-position:60% 50%;}
+.sub-visual.rn-cohero .in .en {display:block; color:rgba(255,255,255,.88); font-size:20px; font-weight:500; letter-spacing:.06em; margin:-4px 0 18px;}
+.rn-svc {position:relative;}
+.rn-svc:before {content:""; position:absolute; left:50%; top:-90px; transform:translateX(-50%); width:100vw; height:520px; z-index:-1; background:linear-gradient(180deg,#f6f3fd 0%,rgba(246,243,253,0) 100%);}
+.rn-svc-head {text-align:center; margin-bottom:40px;}
+.rn-svc-head .lb {display:block; color:var(--rn-primary); font-size:17px; font-weight:700; letter-spacing:.06em; margin-bottom:10px;}
+.rn-svc-head h3 {display:inline-flex; align-items:center; gap:46px; font-size:36px; font-weight:800; letter-spacing:-.04em; color:var(--rn-ink); margin-bottom:18px;}
+.rn-svc-head h3:before, .rn-svc-head h3:after {content:""; width:190px; height:1px; background:#c9bdf3;}
+.rn-svc-head p {font-size:17px; line-height:1.75; color:var(--rn-text);}
+.rn-svc-grid {display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px;}
+.rn-svc-grid a {position:relative; display:flex; flex-direction:column; min-height:182px; padding:24px 24px 66px; border-radius:16px; overflow:hidden; background:#fff; border:1px solid var(--rn-line); box-shadow:0 10px 28px rgba(60,40,140,.08); transition:transform .2s, box-shadow .2s;}
+.rn-svc-grid a:hover {transform:translateY(-4px); box-shadow:0 16px 34px rgba(60,40,140,.15);}
+.rn-svc-grid .ph {position:absolute; right:0; top:0; height:100%; width:46%; object-fit:cover; object-position:right center; z-index:0;}
+.rn-svc-grid .ic, .rn-svc-grid strong, .rn-svc-grid .desc, .rn-svc-grid .go {position:relative; z-index:1;}
+.rn-svc-grid .ic {position:absolute; left:20px; top:18px; width:54px; height:54px; border-radius:50%; background:#f1edfc; display:flex; align-items:center; justify-content:center;}
+.rn-svc-grid .ic.c-green {background:#eaf6ea;} .rn-svc-grid .ic.c-blue {background:#e9f1fd;}
+.rn-svc-grid .ic svg {width:30px; height:30px;}
+.rn-svc-grid strong {min-height:54px; display:flex; align-items:center; padding-left:66px; margin-top:-6px; font-size:23px; font-weight:800; letter-spacing:-.04em; line-height:1.2; color:var(--rn-ink);}
+.rn-svc-grid .desc {margin:12px 0 0 42px; font-size:15.5px; line-height:1.65; color:#3e4252; text-shadow:0 0 8px #fff, 0 0 8px #fff;}
+.rn-svc-grid .go {position:absolute; left:62px; bottom:22px; width:34px; height:34px; border-radius:50%; border:1.5px solid #b7a8ec; color:var(--rn-primary); background:#fff; display:flex; align-items:center; justify-content:center;}
+.rn-svc-grid .go svg {width:17px; height:17px;}
+.rn-svc-grid a:hover .go {background:var(--rn-primary); border-color:var(--rn-primary); color:#fff;}
+.rn-svc-more {display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:10px; margin-top:36px;}
+.rn-svc-more span {font-size:15px; font-weight:700; color:var(--rn-ink); margin-right:6px;}
+.rn-svc-more a {padding:9px 18px; border-radius:20px; border:1px solid #dcd4f5; background:#fff; color:var(--rn-text); font-size:15px;}
+.rn-svc-more a:hover {border-color:var(--rn-primary); color:var(--rn-primary);}
+@media (max-width:1200px){
+	.rn-svc-grid {grid-template-columns:repeat(2,minmax(0,1fr));}
+	.rn-svc-head h3:before, .rn-svc-head h3:after {width:80px;}
+}
+@media (max-width:900px){ .sub-visual.rn-cohero .in .en {font-size:16px; margin-bottom:12px;} }
+@media (max-width:640px){
+	.rn-svc {padding-top:24px;}
+	.rn-svc-head h3 {font-size:24px; gap:14px;}
+	.rn-svc-head h3:before, .rn-svc-head h3:after {width:24px;}
+	.rn-svc-head p {font-size:15px;}
+	.rn-svc-head p br, .rn-svc-grid .desc br {display:none;}
+	.rn-svc-grid {grid-template-columns:1fr; gap:14px;}
+	.rn-svc-grid a {min-height:160px; padding:20px 18px 60px;}
+	.rn-svc-grid .ph {width:42%; opacity:.9;}
+	.rn-svc-grid .ic {left:16px; top:16px; width:46px; height:46px;}
+	.rn-svc-grid .ic svg {width:26px; height:26px;}
+	.rn-svc-grid strong {min-height:46px; padding-left:56px; font-size:19px; margin-top:-4px;}
+	.rn-svc-grid .desc {margin:10px 38% 0 0; font-size:14px;}
+	.rn-svc-grid .go {left:18px; bottom:16px;}
+	.sub-visual.rn-cohero .in .en {font-size:12.5px; margin-bottom:8px;}
+}
+.rn-svc-grid .ph {width:auto; max-width:none; height:100%; object-fit:fill;}
+.rn-svc-grid .desc {margin-left:20px; max-width:250px;}
+@media (max-width:640px){ .rn-svc-grid .ph {width:auto; height:100%;} .rn-svc-grid .desc {max-width:none; margin:10px 40% 0 0;} }
