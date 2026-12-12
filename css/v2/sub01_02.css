@@ -44,7 +44,7 @@
 
 /* 모바일: 한 줄 목록형 카드 */
 @media (max-width:640px){
-	.sub-visual.rn-hero.svc2-hero {background:linear-gradient(90deg,rgba(20,18,90,.9) 0%,rgba(20,18,90,.5) 55%,rgba(20,18,90,0) 80%), var(--hero) right -24px center/auto 160px no-repeat, linear-gradient(90deg,#14125a 0%,#1b1a72 45%,#1d2a8a 100%);}
+	.sub-visual.rn-hero.svc2-hero {background-position:0 0, right -30px center; background-size:auto, auto 165px;}
 	.sub-visual.rn-hero.svc2-hero .in p {max-width:66%;}
 	.rn-svc.svc2 {padding-top:0;}
 	.rn-svc.svc2 .rn-svc-head {margin-bottom:16px;}
@@ -71,7 +71,7 @@
 	.rn-svc.svc2 .svc2-more .ic {width:30px; height:30px;}
 	.rn-svc.svc2 .svc2-more .tx br {display:inline;}
 
-	.rn-svc.svc2 .svc2-cta {gap:16px; min-height:0; margin-top:26px; padding:24px 22px; border-radius:16px; padding-bottom:30px; background-size:78% auto; background-position:right bottom;}
+	.rn-svc.svc2 .svc2-cta {gap:16px; min-height:0; margin-top:26px; padding:24px 22px; border-radius:16px; padding-bottom:30px; background:url("../../images/sub/svc2-cta-m.webp") right bottom/80% auto no-repeat, linear-gradient(90deg,#33268a 0%,#43299f 55%,#2b3aa8 100%);}
 	.rn-svc.svc2 .svc2-cta p {font-size:17px;}
 	.rn-svc.svc2 .svc2-cta .btn {height:40px; padding:0 22px; font-size:14px;}
 }
