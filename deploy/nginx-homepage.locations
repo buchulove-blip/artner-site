@@ -1,0 +1,47 @@
+# 아트너컨설팅 홈페이지·관리자 — LMS 서버(80번)의 server 블록 안에 include 되는 위치 설정
+#   고객 홈페이지 : /homepage/        → /srv/artner-site/www   (정적 파일)
+#   관리자 화면   : /homepage/admin/  → /srv/artner-admin/web  (허용 IP만)
+#   관리자 서버   : /homepage-api/    → PocketBase 127.0.0.1:8090
+# 설치 위치: /etc/nginx/artner-homepage/locations.conf  |  허용 IP 목록: /etc/nginx/artner-admin-allow.conf  (allow x.x.x.x; … deny all;)
+
+location = /homepage { return 301 /homepage/; }
+
+location ^~ /homepage/admin/ {
+    include /etc/nginx/artner-admin-allow.conf;
+    alias /srv/artner-admin/web/;
+    index index.html;
+    add_header Cache-Control "no-cache";
+}
+location = /homepage/admin { return 301 /homepage/admin/; }
+
+location ^~ /homepage/deploy/ { deny all; }
+
+location ^~ /homepage/ {
+    alias /srv/artner-site/www/;
+    index index.html;
+    location ~ /\. { deny all; }
+    location ~* \.(?:css|js|webp|png|jpe?g|gif|svg|ico|woff2?|ttf|otf|pdf)$ {
+        expires 7d;
+        add_header Cache-Control "public";
+    }
+}
+
+# PocketBase 관리 대시보드(/_/)는 허용 IP만
+location ^~ /homepage-api/_/ {
+    include /etc/nginx/artner-admin-allow.conf;
+    proxy_pass http://127.0.0.1:8090/_/;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+}
+
+location ^~ /homepage-api/ {
+    proxy_pass http://127.0.0.1:8090/;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $remote_addr;
+    proxy_set_header X-Forwarded-Proto $scheme;
+    proxy_buffering off;              # 실시간(SSE) 응답
+    client_max_body_size 50m;         # 첨부파일·사진 업로드
+    proxy_read_timeout 300s;
+}

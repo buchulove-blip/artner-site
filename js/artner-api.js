@@ -3,6 +3,8 @@
  * 서버가 응답하지 않아도 페이지는 기존 정적 내용 그대로 보인다. */
 (function ($) {
   var API_BASE = "";   // 예: "https://api.artner.co.kr"  (서버 개통 후 입력)
+  // 시험 운영: 네이버 서버 IP 주소(/homepage/)로 열면 같은 서버의 관리자 서버(/homepage-api)에 연결
+  if (!API_BASE && /^\d+\.\d+\.\d+\.\d+$/.test(location.hostname) && location.pathname.indexOf("/homepage/") === 0) API_BASE = location.origin + "/homepage-api";
   if (!API_BASE || !window.fetch) return;
 
   var root = (document.querySelector('script[src$="artner-api.js"]').getAttribute("src") || "").replace(/js\/artner-api\.js$/, "");

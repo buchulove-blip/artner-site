@@ -11,4 +11,4 @@ mv "$BASE/www.new" "$BASE/www"
 find "$BASE/www" -type d -exec chmod 755 {} +; find "$BASE/www" -type f -exec chmod 644 {} +
 command -v restorecon >/dev/null && restorecon -R "$BASE" || true
 rm -f /tmp/artner-site.tgz
-curl -s -o /dev/null -w "홈페이지 응답: %{http_code}\n" http://127.0.0.1:8080/
+curl -s -o /dev/null -w "홈페이지 응답: %{http_code}\n" http://127.0.0.1/homepage/
