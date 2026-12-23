@@ -156,12 +156,5 @@
       });
     }).catch(function () {});
 
-    /* 8. EOSA.AI 수치·요금 */
-    if ($(".eosa").length) list("product_info", "sort=sort").then(function (rs) {
-      var st = rs.filter(function (r) { return r.key.indexOf("stat_") === 0; }), pr = rs.filter(function (r) { return r.key.indexOf("price_") === 0; });
-      $(".eosa-stats li").each(function (i) { var r = st[i]; if (!r) return; var m = /^(.*?)(\+?)$/.exec(r.value); $(this).html("<b>" + esc(m[1]) + (m[2] ? "<i>+</i>" : "") + "</b><span>" + esc(r.label) + "</span>"); });
-      $(".eosa-price > li").each(function (i) { var r = pr[i]; if (!r) return;
-        $(this).html("<h5>" + esc(r.label) + "</h5>" + (r.value ? "<b>" + esc(r.value) + "</b>" : "") + (r.detail || "").split("\n").filter(Boolean).map(function (t) { return "<p>" + esc(t) + "</p>"; }).join("")); });
-    }).catch(function () {});
   });
 })(jQuery);
