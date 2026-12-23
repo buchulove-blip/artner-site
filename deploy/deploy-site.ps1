@@ -25,15 +25,15 @@ function Send-Files([string[]]$files, [string]$dest) { & scp @scpArgs @files "${
 function Invoke-Remote([string]$cmd) { & ssh @sshArgs $target $cmd; if ($LASTEXITCODE) { throw "서버 명령 실패: $cmd" } }
 
 # 셸 스크립트·설정은 리눅스 줄바꿈(LF)으로 보내야 함
-foreach ($f in 'site-setup.sh', 'site-install.sh', 'nginx-artner-site.conf', 'nginx-homepage.locations') {
+foreach ($f in 'site-setup.sh', 'site-install.sh', 'nginx-artner-site.conf', 'nginx-homepage.locations', 'autodeploy.sh', 'artner-autodeploy.service', 'artner-autodeploy.timer') {
   $t = [IO.File]::ReadAllText((Join-Path $PSScriptRoot $f)) -replace "`r`n", "`n"
   [IO.File]::WriteAllText((Join-Path $tmp $f), $t, (New-Object Text.UTF8Encoding($false)))
 }
 
 if ($Setup) {
-  Write-Host '== 최초 설정 (nginx /homepage/ 경로·관리자 허용 IP·SELinux·방화벽)'
+  Write-Host '== 최초 설정 (nginx /homepage/ 경로·관리자 허용 IP·SELinux·방화벽·자동 반영)'
   Invoke-Remote 'mkdir -p /tmp/artner-site-setup'
-  Send-Files @("$tmp\site-setup.sh", "$tmp\nginx-artner-site.conf", "$tmp\nginx-homepage.locations") '/tmp/artner-site-setup/'
+  Send-Files @("$tmp\site-setup.sh", "$tmp\nginx-artner-site.conf", "$tmp\nginx-homepage.locations", "$tmp\autodeploy.sh", "$tmp\artner-autodeploy.service", "$tmp\artner-autodeploy.timer") '/tmp/artner-site-setup/'
   Invoke-Remote 'bash /tmp/artner-site-setup/site-setup.sh'
 }
 

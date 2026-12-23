@@ -1,0 +1,7 @@
+[Unit]
+Description=Artner homepage/admin auto deploy from GitHub
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/artner-autodeploy.sh

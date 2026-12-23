@@ -46,5 +46,20 @@ fi
 
 nginx -t
 systemctl reload nginx
+
+# 자동 반영: GitHub 에 올라온 수정을 1분 안에 서버에 반영 (파일 복사만)
+command -v git >/dev/null || dnf install -y git
+install -m 755 "$SRC/autodeploy.sh" /usr/local/bin/artner-autodeploy.sh
+cp "$SRC/artner-autodeploy.service" "$SRC/artner-autodeploy.timer" /etc/systemd/system/
+systemctl daemon-reload
+systemctl enable --now artner-autodeploy.timer >/dev/null 2>&1
+# 비공개 artner-admin 저장소를 읽기 전용으로 받기 위한 배포 키
+mkdir -p /root/.ssh && chmod 700 /root/.ssh
+[ -f /root/.ssh/artner_admin_deploy ] || ssh-keygen -q -t ed25519 -N '' -C artner-lms-autodeploy -f /root/.ssh/artner_admin_deploy
 rm -rf "$SRC"
+echo ""
+echo "자동 반영 켜짐 (1분마다) — 기록: tail /var/log/artner-autodeploy.log"
+echo "▼ 아래 한 줄(공개 키)을 GitHub artner-admin > Settings > Deploy keys > Add deploy key 에 붙여넣기 (Allow write access 체크 안 함)"
+cat /root/.ssh/artner_admin_deploy.pub
+echo ""
 echo "홈페이지 설정 완료 — 관리자 허용 IP: $(grep -c '^allow' $ALLOW)개 ($ALLOW)"
