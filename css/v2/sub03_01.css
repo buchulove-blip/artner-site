@@ -108,3 +108,20 @@
 }
 .p-edu .edu-tbl tbody th .nm {display:flex; align-items:center; gap:10px; color:#1f1a4d; font-weight:700; font-size:16.5px; white-space:nowrap;}
 @media (max-width:900px){ .p-edu .edu-tbl tbody th .nm {white-space:normal;} }
+
+/* 과정 한눈에 비교하기 = 아트너에듀 첫 화면 */
+.p-edu .edu-cmp-hd {display:flex; align-items:flex-end; justify-content:space-between; gap:20px; margin-bottom:18px;}
+.p-edu .edu-cmp-hd .edu-cmp-lead {margin:-6px 0 0;}
+.p-edu .edu-cmp-open {flex:none; display:inline-flex; align-items:center; gap:6px; height:42px; padding:0 18px; border-radius:21px; border:1.5px solid var(--rn-primary); color:var(--rn-primary); font-size:15px; font-weight:700; background:#fff; white-space:nowrap;}
+.p-edu .edu-cmp-open:hover {background:#f4f1ff;}
+.p-edu .edu-cmp-open svg {width:14px; height:14px;}
+.p-edu .edu-frame {position:relative; border:1px solid #e1e3ee; border-radius:16px; overflow:hidden; background:#f6f7fb; box-shadow:0 14px 34px rgba(31,26,77,.08);}
+.p-edu .edu-frame-bar {display:flex; align-items:center; gap:6px; height:38px; padding:0 14px; background:#eef0f6; border-bottom:1px solid #e1e3ee;}
+.p-edu .edu-frame-bar i {width:10px; height:10px; border-radius:50%; background:#d3d6e2;}
+.p-edu .edu-frame-bar span {margin-left:10px; font-size:13px; color:#7b8095;}
+.p-edu .edu-frame iframe {position:relative; z-index:1; display:block; width:100%; height:820px; border:0; background:#fff;}
+.p-edu .edu-frame-fb {display:none; padding:120px 20px; text-align:center; font-size:15px; color:#6b7085; background:#fff;}
+.p-edu .edu-frame.off iframe {display:none;} .p-edu .edu-frame.off .edu-frame-fb {display:block;}
+.p-edu .edu-frame-fb a {color:var(--rn-primary); font-weight:700;}
+@media (max-width:900px){ .p-edu .edu-cmp-hd {flex-direction:column; align-items:flex-start;} .p-edu .edu-frame iframe {height:640px;} }
+@media (max-width:640px){ .p-edu .edu-frame iframe {height:560px;} .p-edu .edu-cmp-open {height:38px; font-size:14px;} }

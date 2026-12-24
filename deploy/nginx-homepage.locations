@@ -19,6 +19,10 @@ location ^~ /homepage/deploy/ { deny all; }
 location ^~ /homepage/ {
     alias /srv/artner-site/www/;
     index index.html;
+    # 삭제한 예전 교육 과정 페이지 → 교육·자격인증 소개 (검색엔진·다른 사이트의 예전 주소)
+    location ~ ^/homepage/sub/(sub03_02|sub03_02_02|sub03_02_03|sub03_02_04|sub03_03|sub03_03_02|sub03_04|sub03_05)\.html$ {
+        return 301 /homepage/sub/sub03_01.html;
+    }
     location ~ /\. { deny all; }
     location ~* \.(?:css|js)$ {              # 디자인·기능 파일: 매번 바뀌었는지 확인 (수정이 바로 보이도록)
         add_header Cache-Control "no-cache";
