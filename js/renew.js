@@ -12,7 +12,7 @@
 		["내부통제 평가·인증", "sub/sub02_04.html", "컨설팅 내부통제 평가 인증"],
 		["인권영향평가", "sub/sub02_05.html", "컨설팅 인권 ESG 공급망"],
 		["교육·자격인증 소개", "sub/sub03_01.html", "교육 자격 edu certi KCIA 내부감사사 ICCP 전산감사 CAATs 내부통제 기본과정 AI 리스크 CICS CICP 내부통제사"],
-		["ESG 인증", "sub/sub07_01.html", "ESG 지속가능 인증 환경 사회 지배구조"],
+		["Solution", "sub/sub07_01.html", "ESG 인증 ESG 지속가능 인증 환경 사회 지배구조"],
 		["EOSA AI", "sub/sub04_03.html", "EOSA 어사 AI 인공지능 감사"],
 		["Audit Software", "sub/sub04_01.html", "IDEA JCAATs 감사 소프트웨어 디지털"],
 		["Data Analysis", "sub/sub05_01.html", "데이터 분석 디지털"],
