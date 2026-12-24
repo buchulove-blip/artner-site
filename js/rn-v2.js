@@ -13,12 +13,12 @@
 	if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
 
-/* 모바일 메뉴: 맨 아래에 아트너에듀(교육 신청·수강) 바로가기 추가 */
+/* 모바일 메뉴: 맨 아래에 아트너아카데미(교육 신청·수강) 바로가기 추가 */
 (function(){
 	function add(){
 		var ul = document.querySelector('.nav-menu > ul'); if(!ul || ul.querySelector('.rn-m-edu')) return;
 		var li = document.createElement('li'); li.className = 'rn-m-edu';
-		li.innerHTML = '<a href="http://211.233.211.66/courses" target="_blank" rel="noopener">아트너에듀 교육센터 ↗</a>';
+		li.innerHTML = '<a href="http://211.233.211.66/courses" target="_blank" rel="noopener">아트너아카데미 교육센터 ↗</a>';
 		ul.appendChild(li);
 	}
 	if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function(){ setTimeout(add, 0); }); else setTimeout(add, 0);

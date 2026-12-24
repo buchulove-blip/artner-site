@@ -148,16 +148,16 @@
 #footer .visitant.rn-on .number {background:rgba(255,255,255,.12); border-radius:22px; padding:10px 20px;}
 @media (max-width:640px){ #footer:after {width:240px; height:110px;} }
 
-/* 머리글 아트너에듀 버튼 (교육 신청·수강은 아트너에듀) */
+/* 머리글 아트너아카데미 버튼 (교육 신청·수강은 아트너아카데미) */
 .rn-edu-btn {display:inline-flex; align-items:center; gap:6px; height:50px; padding:0 22px; border-radius:25px; border:1.5px solid var(--rn-primary); color:var(--rn-primary) !important; background:#fff; font-size:16px; font-weight:600; white-space:nowrap; transition:background .2s,color .2s;}
 .rn-edu-btn:hover {background:var(--rn-primary); color:#fff !important;}
 .rn-edu-btn .rn-ext {width:14px; height:14px;}
 @media (max-width:1440px){ .rn-edu-btn {height:44px; padding:0 16px; font-size:15px;} }
 @media (max-width:640px){ .rn-edu-btn {display:none;} }
-/* 모바일 메뉴 맨 아래 아트너에듀 */
+/* 모바일 메뉴 맨 아래 아트너아카데미 */
 .nav-menu li.rn-m-edu > a {color:var(--rn-primary) !important; font-weight:700;}
 
-/* 교육 신청 안내 (신청은 아트너에듀) */
+/* 교육 신청 안내 (신청은 아트너아카데미) */
 .rn-apply-sec {margin-top:70px;}
 .rn-apply {display:flex; align-items:center; justify-content:space-between; gap:30px; padding:36px 40px; border-radius:20px; background:linear-gradient(120deg,#f4f1ff 0%,#eef3ff 100%); border:1px solid #e3dcff;}
 .rn-apply-tx strong {display:block; font-size:24px; font-weight:800; color:#1f1a4d; margin-bottom:10px;}
