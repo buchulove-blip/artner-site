@@ -60,3 +60,7 @@
 	.main-customer-list .item-wrap .item-wraps:nth-child(5n) {border-right:1px solid #ddd;}
 	.main-customer-list .item-wrap .item-wraps .img img {min-width:0; min-height:0; width:100%; height:auto;}
 }
+
+/* 첫 화면 큰 제목(Total Audit Service Provider) — 한 줄 유지, 좁은 화면은 폭에 맞춰 글자 축소 */
+.rn-hero.dark h2 {white-space:nowrap; max-width:none; font-size:min(62px, calc((100vw - 48px) / 12.6));}
+@media (max-width:640px){ .rn-hero.dark h2 {font-size:min(40px, calc((100vw - 48px) / 12.6));} }
