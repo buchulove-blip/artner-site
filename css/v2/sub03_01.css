@@ -106,3 +106,5 @@
 	.p-edu .edu-tbl td::before {content:attr(data-label); flex:0 0 74px; color:#8a8fa3; font-size:13.5px;}
 	.p-edu .edu-tbl td.go {padding:8px 16px 12px;} .p-edu .edu-tbl td.go::before {content:none;}
 }
+.p-edu .edu-tbl tbody th .nm {display:flex; align-items:center; gap:10px; color:#1f1a4d; font-weight:700; font-size:16.5px; white-space:nowrap;}
+@media (max-width:900px){ .p-edu .edu-tbl tbody th .nm {white-space:normal;} }
