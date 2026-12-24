@@ -110,8 +110,8 @@
 @media (max-width:900px){ .p-edu .edu-tbl tbody th .nm {white-space:normal;} }
 
 /* 과정 한눈에 비교하기 = 아트너아카데미 첫 화면 */
-.p-edu .edu-cmp-hd {display:flex; align-items:flex-end; justify-content:space-between; gap:20px; margin-bottom:18px;}
-.p-edu .edu-cmp-hd .edu-cmp-lead {margin:-6px 0 0;}
+.p-edu .edu-cmp-hd {display:flex; align-items:center; justify-content:space-between; gap:20px; margin-bottom:18px;}
+.p-edu .edu-cmp-hd .edu-cmp-lead {margin:0;}
 .p-edu .edu-cmp-open {flex:none; display:inline-flex; align-items:center; gap:6px; height:42px; padding:0 18px; border-radius:21px; border:1.5px solid var(--rn-primary); color:var(--rn-primary); font-size:15px; font-weight:700; background:#fff; white-space:nowrap;}
 .p-edu .edu-cmp-open:hover {background:#f4f1ff;}
 .p-edu .edu-cmp-open svg {width:14px; height:14px;}
