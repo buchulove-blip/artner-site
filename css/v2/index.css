@@ -64,3 +64,4 @@
 /* 첫 화면 큰 제목(Total Audit Service Provider) — 한 줄 유지, 좁은 화면은 폭에 맞춰 글자 축소 */
 .rn-hero.dark h2 {white-space:nowrap; max-width:none; font-size:min(48px, calc((100vw - 48px) / 12.6));}
 @media (max-width:640px){ .rn-hero.dark h2 {font-size:min(30px, calc((100vw - 48px) / 13.5));} }
+@media (min-width:1025px){ .rn-hero.dark .txt {flex-basis:640px;} .rn-hero.dark .txt p {white-space:nowrap;} }
