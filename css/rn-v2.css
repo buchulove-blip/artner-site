@@ -147,3 +147,29 @@
 #footer .contain {position:relative; z-index:1;}
 #footer .visitant.rn-on .number {background:rgba(255,255,255,.12); border-radius:22px; padding:10px 20px;}
 @media (max-width:640px){ #footer:after {width:240px; height:110px;} }
+
+/* 머리글 아트너에듀 버튼 (교육 신청·수강은 아트너에듀) */
+.rn-edu-btn {display:inline-flex; align-items:center; gap:6px; height:50px; padding:0 22px; border-radius:25px; border:1.5px solid var(--rn-primary); color:var(--rn-primary) !important; background:#fff; font-size:16px; font-weight:600; white-space:nowrap; transition:background .2s,color .2s;}
+.rn-edu-btn:hover {background:var(--rn-primary); color:#fff !important;}
+.rn-edu-btn .rn-ext {width:14px; height:14px;}
+@media (max-width:1440px){ .rn-edu-btn {height:44px; padding:0 16px; font-size:15px;} }
+@media (max-width:640px){ .rn-edu-btn {display:none;} }
+/* 모바일 메뉴 맨 아래 아트너에듀 */
+.nav-menu li.rn-m-edu > a {color:var(--rn-primary) !important; font-weight:700;}
+
+/* 교육 신청 안내 (신청은 아트너에듀) */
+.rn-apply-sec {margin-top:70px;}
+.rn-apply {display:flex; align-items:center; justify-content:space-between; gap:30px; padding:36px 40px; border-radius:20px; background:linear-gradient(120deg,#f4f1ff 0%,#eef3ff 100%); border:1px solid #e3dcff;}
+.rn-apply-tx strong {display:block; font-size:24px; font-weight:800; color:#1f1a4d; margin-bottom:10px;}
+.rn-apply-tx p {font-size:16px; line-height:1.65; color:#4b4f63; margin:0;}
+.rn-apply-tx p b {color:var(--rn-primary);}
+.rn-apply-steps {display:flex; flex-wrap:wrap; gap:8px 20px; margin:16px 0 0; padding:0; list-style:none;}
+.rn-apply-steps li {display:flex; align-items:center; gap:8px; font-size:15px; color:#2d2f45; font-weight:600;}
+.rn-apply-steps li b {display:inline-flex; align-items:center; justify-content:center; width:24px; height:24px; border-radius:50%; background:var(--rn-primary); color:#fff; font-size:13px;}
+.rn-apply-btns {flex:none; display:flex; flex-direction:column; gap:10px;}
+.rn-apply .rn-pill {display:inline-flex; align-items:center; justify-content:center; gap:8px; height:54px; padding:0 30px; border-radius:27px; background:var(--rn-primary); color:#fff !important; font-size:17px; font-weight:700; box-shadow:0 8px 20px rgba(106,79,200,.25); transition:background .2s; text-decoration:none;}
+.rn-apply .rn-pill:hover {background:#5a3fb8;}
+.rn-apply .rn-pill.line {background:#fff; color:var(--rn-primary) !important; border:1.5px solid var(--rn-primary); box-shadow:none;}
+.rn-apply .rn-pill.line:hover {background:#f4f1ff;}
+@media (max-width:900px){ .rn-apply {flex-direction:column; align-items:stretch; padding:28px 22px;} .rn-apply-btns {flex-direction:column;} }
+@media (max-width:640px){ .rn-apply-sec {margin-top:44px;} .rn-apply-tx strong {font-size:20px;} .rn-apply-tx p {font-size:15px;} .rn-apply .rn-pill {height:48px; font-size:15.5px;} }

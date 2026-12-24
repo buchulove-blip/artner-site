@@ -78,3 +78,31 @@
 	.p-edu .edu-cal > svg:first-child {width:26px; height:26px;}
 	.p-edu .edu-cal .ar {width:15px; height:15px;}
 }
+
+/* 과정 비교표 (안내판) */
+.p-edu .edu-cmp {margin-top:60px;}
+.p-edu .edu-cmp-lead {font-size:16px; color:#5b6075; margin:-6px 0 22px;}
+.p-edu .edu-tbl-wrap {border:1px solid #e4e6ef; border-radius:16px; overflow:hidden; background:#fff;}
+.p-edu .edu-tbl {width:100%; border-collapse:collapse; font-size:15.5px; line-height:1.5;}
+.p-edu .edu-tbl thead th {background:#f5f3ff; color:#3b3480; font-weight:700; padding:15px 16px; text-align:left; border-bottom:1px solid #e4e6ef; white-space:nowrap;}
+.p-edu .edu-tbl tbody th, .p-edu .edu-tbl td {padding:18px 16px; border-bottom:1px solid #eef0f5; vertical-align:middle; text-align:left; color:#3a3e52; font-weight:400;}
+.p-edu .edu-tbl tbody tr:last-child th, .p-edu .edu-tbl tbody tr:last-child td {border-bottom:0;}
+.p-edu .edu-tbl tbody tr:hover {background:#faf9ff;}
+.p-edu .edu-tbl tbody th a {display:flex; align-items:center; gap:10px; color:#1f1a4d; font-weight:700; font-size:16.5px; white-space:nowrap;}
+.p-edu .edu-tbl .bdg {flex:none; display:inline-flex; align-items:center; justify-content:center; min-width:62px; height:26px; padding:0 8px; border-radius:13px; background:#ece8ff; color:#5b43c4; font-size:12.5px; font-weight:700;}
+.p-edu .edu-tbl .kind {display:inline-block; padding:3px 10px; border-radius:12px; background:#eef6ff; color:#1f6fb8; font-size:13.5px; font-weight:700; white-space:nowrap;}
+.p-edu .edu-tbl .kind.cert {background:#eaf8ee; color:#1d8a43;}
+.p-edu .edu-tbl .kind.intl {background:#fff2e5; color:#c2620a;}
+.p-edu .edu-tbl td.go a {display:inline-flex; align-items:center; gap:4px; color:var(--rn-primary); font-weight:700; font-size:14.5px; white-space:nowrap;}
+.p-edu .edu-tbl td.go svg {width:14px; height:14px;}
+@media (max-width:900px){
+	.p-edu .edu-tbl-wrap {border:0; background:none; border-radius:0;}
+	.p-edu .edu-tbl thead {display:none;}
+	.p-edu .edu-tbl, .p-edu .edu-tbl tbody, .p-edu .edu-tbl tr, .p-edu .edu-tbl th, .p-edu .edu-tbl td {display:block; width:100%;}
+	.p-edu .edu-tbl tr {border:1px solid #e4e6ef; border-radius:14px; background:#fff; margin-bottom:12px; padding:6px 0; position:relative;}
+	.p-edu .edu-tbl tbody th {padding:14px 16px 8px; border:0;}
+	.p-edu .edu-tbl tbody th a {white-space:normal;}
+	.p-edu .edu-tbl td {display:flex; gap:12px; padding:5px 16px; border:0; font-size:14.5px;}
+	.p-edu .edu-tbl td::before {content:attr(data-label); flex:0 0 74px; color:#8a8fa3; font-size:13.5px;}
+	.p-edu .edu-tbl td.go {padding:8px 16px 12px;} .p-edu .edu-tbl td.go::before {content:none;}
+}
