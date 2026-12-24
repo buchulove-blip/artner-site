@@ -70,3 +70,8 @@
 	.rn-hero.dark h2 {font-size:min(48px, calc((50vw - 80px) / 12.4));}
 	.rn-hero.dark .txt p {font-size:max(14px, min(17.5px, calc((50vw - 205px) / 30.5)));}
 }
+
+/* 서비스 카드 6개 (평가·인증 추가) */
+.c-teal {color:#1a9a8f;}
+.rn-services li.s-teal a {background:linear-gradient(180deg,#e8f6f4,#f2faf9);}
+@media (min-width:1025px){ .rn-services ul {grid-template-columns:repeat(3,1fr);} .rn-services li a {min-height:200px;} }
