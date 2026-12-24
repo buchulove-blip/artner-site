@@ -2,7 +2,7 @@
 .rn-hero.dark {background:#fff; padding:0 0 10px;}
 .rn-hero.dark:before {content:""; position:absolute; left:0; right:0; top:0; bottom:58px; width:auto; height:auto; border-radius:0; opacity:1; background:#1b1670 url("../../images/main/hero-dark.webp") 50% 0/cover no-repeat;}
 .rn-hero.dark:after {display:none;}
-.rn-hero.dark .contain:not(.rn-quick) {min-height:0; padding-top:44px; padding-bottom:30px; max-width:1200px;}
+.rn-hero.dark .contain:not(.rn-quick) {min-height:0; padding-top:44px; padding-bottom:30px; max-width:1480px;}
 .rn-hero.dark .txt {flex:0 0 520px;}
 .rn-hero.dark .visual {display:none;}
 .rn-hero.dark .rn-badge {background:rgba(255,255,255,.16); color:#fff; font-size:16px; padding:8px 18px; backdrop-filter:blur(2px);}
