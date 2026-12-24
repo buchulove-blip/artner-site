@@ -75,3 +75,8 @@
 .c-teal {color:#1a9a8f;}
 .rn-services li.s-teal a {background:linear-gradient(180deg,#e8f6f4,#f2faf9);}
 @media (min-width:1025px){ .rn-services ul {grid-template-columns:repeat(3,1fr);} .rn-services li a {min-height:200px;} }
+/* 배너 아래 바로가기 6개 */
+.bg-teal {background:#e4f5f2;}
+.rn-hero.dark .rn-quick {max-width:1400px;}
+@media (min-width:1201px){ .rn-hero.dark .rn-quick ul {grid-template-columns:repeat(6,1fr);} }
+@media (min-width:901px) and (max-width:1200px){ .rn-hero.dark .rn-quick ul {grid-template-columns:repeat(6,1fr);} }
