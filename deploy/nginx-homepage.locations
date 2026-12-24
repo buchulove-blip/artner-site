@@ -20,7 +20,10 @@ location ^~ /homepage/ {
     alias /srv/artner-site/www/;
     index index.html;
     location ~ /\. { deny all; }
-    location ~* \.(?:css|js|webp|png|jpe?g|gif|svg|ico|woff2?|ttf|otf|pdf)$ {
+    location ~* \.(?:css|js)$ {              # 디자인·기능 파일: 매번 바뀌었는지 확인 (수정이 바로 보이도록)
+        add_header Cache-Control "no-cache";
+    }
+    location ~* \.(?:webp|png|jpe?g|gif|svg|ico|woff2?|ttf|otf|pdf)$ {
         expires 7d;
         add_header Cache-Control "public";
     }
