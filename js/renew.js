@@ -16,7 +16,7 @@
 		["EOSA AI", "sub/sub04_03.html", "EOSA 어사 AI 인공지능 감사"],
 		["Audit Software", "sub/sub04_01.html", "IDEA JCAATs 감사 소프트웨어 디지털"],
 		["Data Analysis", "sub/sub05_01.html", "데이터 분석 디지털"],
-		["아트너리서치 설문 플랫폼", "sub/sub08_01.html", "아트너리서치 리서치 설문 조사 만족도"],
+		["설문조사", "sub/sub08_01.html", "아트너리서치 리서치 설문 조사 만족도"],
 		["상담 문의", "sub/sub06_01.html", "문의 상담 contact 연락"],
 		["오시는 길", "sub/sub06_02.html", "위치 주소 지도 찾아오는길"]
 	];
