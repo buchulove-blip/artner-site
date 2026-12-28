@@ -204,3 +204,14 @@
 .co2-greet .sign .sig-img {width:auto; height:58px; margin:-12px 0 -12px 6px; transform:rotate(-3deg);}
 @media (max-width:640px){ .co2-greet .sign {flex-wrap:wrap; row-gap:4px;} .co2-greet .sign .sig-img {height:44px; flex-basis:100%; max-width:none; object-fit:contain; object-position:right; margin:4px 0 0;} }
 .co3-hist {scroll-margin-top:calc(var(--rn-header-h,84px) + 20px);}
+
+/* 사업영역 — 첫 화면 서비스 6종과 동일 */
+.co3-biz {grid-template-columns:repeat(6,minmax(0,1fr)); gap:14px;}
+.co3-biz li:last-child {grid-column:auto;}
+.co3-biz strong {font-size:17px; white-space:nowrap;}
+.co3-biz .desc {font-size:14px;}
+@media (max-width:1200px){ .co3-biz {grid-template-columns:repeat(3,minmax(0,1fr));} }
+@media (max-width:900px){ .co3-biz {grid-template-columns:repeat(2,minmax(0,1fr));} .co3-biz li:last-child {grid-column:auto;} }
+@media (max-width:640px){ .co3-biz {grid-template-columns:1fr;} }
+.co3-biz .ic.c-teal {color:#1a9a8f;}
+.co3-biz .ic.c-purple {color:#7b5fd6;} .co3-biz .ic.c-orange {color:#f39a2b;} .co3-biz .ic.c-green {color:#4caf50;} .co3-biz .ic.c-blue {color:#3f7ee8;} .co3-biz .ic.c-pink {color:#ee5468;}
