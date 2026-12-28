@@ -3,7 +3,7 @@
 	var root = /\/(sub|bbs)\/[^\/]*$/.test(location.pathname) ? "../" : "";
 
 	var PAGES = [
-		["회사개요", "sub/sub01_01.html", "회사 소개 회사소개 about 아트너컨설팅 인사말 연혁"],
+		["회사개요", "sub/sub01_01.html", "회사 소개 회사소개 about 아트너컨설팅 인사말 연혁 걸어온 길"],
 		["사업분야", "sub/sub01_02.html", "서비스 소개 our service 서비스"],
 		["주요 고객사", "sub/sub01_03.html", "our client 고객 기관"],
 		["내부감사 품질평가", "sub/sub02_01.html", "컨설팅 consulting 감사 품질"],

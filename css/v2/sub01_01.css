@@ -156,3 +156,46 @@
 	.co2-cta p {font-size:13.5px;}
 	.co2-cta .rn-co-cta-btn {height:40px; padding:0 22px; font-size:14px;}
 }
+
+/* 걸어온 길 — 단계별 로드맵 */
+.co3-hist .since {min-height:0; padding:30px 44px; margin-bottom:46px;}
+.co3-hist .since .yr {font-size:34px; margin-bottom:6px;}
+.co3-road {position:relative;}
+.co3-road .track {position:absolute; left:0; right:26px; top:21px; height:8px; border-radius:4px; background:linear-gradient(90deg,#c9bdf6,#7b5fd6 55%,#4f8de8);}
+.co3-road .track:after {content:""; position:absolute; right:-26px; top:50%; transform:translateY(-50%); border:16px solid transparent; border-left:26px solid #4f8de8; border-right:0;}
+.co3-road > ol {position:relative; display:grid; grid-template-columns:repeat(4,1fr); gap:22px;}
+.co3-road .pt {display:flex; align-items:center; gap:12px; height:50px;}
+.co3-road .pt .dot {flex:none; width:22px; height:22px; border-radius:50%; background:#fff; border:5px solid #7b5fd6; box-shadow:0 0 0 5px rgba(123,95,214,.16);}
+.co3-road .st4 .pt .dot {border-color:#4f8de8; box-shadow:0 0 0 5px rgba(79,141,232,.18);}
+.co3-road .pt strong {padding:4px 14px; border-radius:16px; background:#fff; color:#2a2160; font-size:22px; font-weight:800; letter-spacing:-.02em; box-shadow:0 4px 14px rgba(60,40,110,.1);}
+.co3-road .st ul {margin-top:18px; padding:22px 20px 20px; border-radius:16px; background:#f7f5fd; border:1px solid #ece8fa; min-height:250px; box-sizing:border-box;}
+.co3-road .st4 ul {background:#f2f7fe; border-color:#e3edfb;}
+.co3-road .st ul > li {position:relative; padding-left:16px; font-size:15px; line-height:1.55; color:#555b70; word-break:keep-all;}
+.co3-road .st ul > li + li {margin-top:10px;}
+.co3-road .st ul > li:before {content:""; position:absolute; left:2px; top:.62em; width:6px; height:6px; border-radius:50%; background:#c3c6d4;}
+.co3-road .st ul > li.hl {color:#1f1a4d; font-weight:700;}
+.co3-road .st ul > li.hl:before {background:#7b5fd6;}
+.co3-road .st4 ul > li.hl:before {background:#4f8de8;}
+.co3-foot {display:flex; align-items:center; justify-content:space-between; gap:16px; margin-top:22px;}
+.co3-foot .lg {display:inline-flex; align-items:center; gap:8px; font-size:14px; color:#6b7085;}
+.co3-foot .lg i {width:8px; height:8px; border-radius:50%; background:#7b5fd6;}
+.co3-foot .co2-down {margin:0;}
+@media (max-width:1100px){
+	.co3-road > ol {grid-template-columns:repeat(2,1fr); row-gap:30px;}
+	.co3-road .track {display:none;}
+}
+@media (max-width:640px){
+	.co3-hist .since {display:flex; padding:22px 22px; margin-bottom:28px;}
+	.co3-hist .since .yr {font-size:26px;}
+	.co3-hist .since p {font-size:14.5px;}
+	.co3-road > ol {grid-template-columns:1fr; row-gap:0; padding-left:4px;}
+	.co3-road > ol:before {content:""; position:absolute; left:14px; top:20px; bottom:20px; width:4px; border-radius:2px; background:linear-gradient(180deg,#c9bdf6,#7b5fd6,#4f8de8);}
+	.co3-road .st {position:relative; padding-bottom:22px;}
+	.co3-road .pt strong {font-size:18px;}
+	.co3-road .st ul {margin:10px 0 0 34px; min-height:0; padding:16px;}
+	.co3-road .st ul > li {font-size:14px;}
+	.co3-foot {flex-direction:column; align-items:flex-start;}
+}
+.co3-road .st {display:flex; flex-direction:column;}
+.co3-road .st ul {flex:1; min-height:0;}
+@media (max-width:640px){ .co3-road .st ul {flex:none;} }
