@@ -200,3 +200,6 @@
 .co3-road .st ul {flex:1; min-height:0;}
 @media (max-width:640px){ .co3-road .st ul {flex:none;} }
 .co3-foot {justify-content:flex-end;}
+.co2-greet .sign {display:flex; align-items:center; justify-content:flex-end; gap:10px;}
+.co2-greet .sign .sig-img {width:auto; height:58px; margin:-12px 0 -12px 6px; transform:rotate(-3deg);}
+@media (max-width:640px){ .co2-greet .sign {flex-wrap:wrap; row-gap:4px;} .co2-greet .sign .sig-img {height:44px; flex-basis:100%; max-width:none; object-fit:contain; object-position:right; margin:4px 0 0;} }
