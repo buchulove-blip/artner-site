@@ -199,3 +199,4 @@
 .co3-road .st {display:flex; flex-direction:column;}
 .co3-road .st ul {flex:1; min-height:0;}
 @media (max-width:640px){ .co3-road .st ul {flex:none;} }
+.co3-foot {justify-content:flex-end;}
