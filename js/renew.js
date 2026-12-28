@@ -14,8 +14,8 @@
 		["교육·자격 소개", "sub/sub03_01.html", "교육·자격 교육 자격 edu certi KCIA 내부감사사 ICCP 전산감사 CAATs 내부통제 기본과정 AI 리스크 CICS CICP 내부통제사"],
 		["Solution", "sub/sub07_01.html", "ESG 인증 ESG 지속가능 인증 환경 사회 지배구조"],
 		["EOSA AI", "sub/sub04_03.html", "EOSA 어사 AI 인공지능 감사"],
-		["Audit Software", "sub/sub04_01.html", "IDEA JCAATs 감사 소프트웨어 디지털"],
-		["Data Analysis", "sub/sub05_01.html", "데이터 분석 디지털"],
+		["Audit Software", "sub/sub04_01.html", "Solution 솔루션 디지털 감사 IDEA JCAATs 감사 소프트웨어 디지털"],
+		["Data Analysis", "sub/sub05_01.html", "Solution 솔루션 디지털 감사 데이터 분석 디지털"],
 		["설문조사", "sub/sub08_01.html", "아트너리서치 리서치 설문 조사 만족도"],
 		["상담 문의", "sub/sub06_01.html", "문의 상담 contact 연락"],
 		["오시는 길", "sub/sub06_02.html", "위치 주소 지도 찾아오는길"]
