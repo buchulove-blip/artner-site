@@ -32,3 +32,7 @@
 	.icsr-t {font-size:18px;}
 	.icsr-why, .icsr-comp, .icsr-step {grid-template-columns:1fr; gap:10px; margin-bottom:30px;}
 }
+.icsr-comp.six {grid-template-columns:repeat(3,1fr); gap:14px;}
+.icsr-step.five {grid-template-columns:repeat(5,1fr);}
+@media (max-width:1100px){ .icsr-step.five {grid-template-columns:repeat(2,1fr);} .icsr-comp.six {grid-template-columns:repeat(2,1fr);} }
+@media (max-width:640px){ .icsr-comp.six, .icsr-step.five {grid-template-columns:1fr;} }
