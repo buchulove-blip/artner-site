@@ -1,0 +1,34 @@
+/* ESG 인증 — ESG 내부통제 수준 진단 (COSO ICSR) */
+.rn-points li .more {grid-column:2; margin-top:12px; font-size:14px; font-weight:700; color:var(--rn-primary);}
+.icsr {max-width:1100px; margin:10px auto 50px; scroll-margin-top:calc(var(--rn-header-h,84px) + 20px);}
+.icsr-head {padding:36px 40px; border-radius:20px; background:linear-gradient(120deg,#2e2a72,#4f46b8 60%,#3f7ee8); color:#fff; margin-bottom:40px;}
+.icsr-head .tag {display:inline-block; padding:4px 12px; border-radius:14px; background:rgba(255,255,255,.16); font-size:13px; font-weight:700; letter-spacing:.02em;}
+.icsr-head h3 {margin:12px 0 12px; font-size:28px; font-weight:800; color:#fff;}
+.icsr-head p {font-size:16px; line-height:1.75; color:rgba(255,255,255,.92); word-break:keep-all;}
+.icsr-head b {color:#fff;}
+.icsr-t {font-size:21px; font-weight:800; color:var(--rn-ink,#1f1a4d); margin:0 0 16px;}
+.icsr-why {display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-bottom:44px;}
+.icsr-why li {padding:24px 22px; border-radius:16px; background:#f6f3fd; border:1px solid #ece8fa;}
+.icsr-why strong {display:block; font-size:17px; color:#2a2160; margin-bottom:8px;}
+.icsr-why p {font-size:14.5px; line-height:1.65; color:#555b70; word-break:keep-all;}
+.icsr-comp {display:grid; grid-template-columns:repeat(5,1fr); gap:12px; margin-bottom:44px;}
+.icsr-comp li {position:relative; padding:22px 18px 22px; border-radius:16px; background:#fff; border:1px solid #e6e1f6; box-shadow:0 6px 18px rgba(60,40,140,.06);}
+.icsr-comp em {display:inline-flex; width:34px; height:34px; align-items:center; justify-content:center; border-radius:50%; background:var(--rn-primary); color:#fff; font-style:normal; font-weight:800; font-size:14px;}
+.icsr-comp strong {display:block; margin:12px 0 8px; font-size:17px; color:#2a2160;}
+.icsr-comp small {display:block; margin-top:2px; font-size:12px; font-weight:600; color:#8a86a8;}
+.icsr-comp p {font-size:14px; line-height:1.6; color:#555b70; word-break:keep-all;}
+.icsr-step {display:grid; grid-template-columns:repeat(4,1fr); gap:12px; counter-reset:s; margin-bottom:30px;}
+.icsr-step li {position:relative; padding:22px 20px; border-radius:16px; background:#f2f7fe; border:1px solid #e3edfb;}
+.icsr-step li:not(:last-child):after {content:""; position:absolute; right:-10px; top:50%; width:8px; height:8px; border-top:2px solid #8fb2ee; border-right:2px solid #8fb2ee; transform:translateY(-50%) rotate(45deg);}
+.icsr-step span {font-size:12.5px; font-weight:800; color:#3f7ee8; letter-spacing:.04em;}
+.icsr-step strong {display:block; margin:6px 0 8px; font-size:17px; color:#1f2d5c;}
+.icsr-step p {font-size:14px; line-height:1.6; color:#555b70; word-break:keep-all;}
+.icsr-out {display:flex; flex-wrap:wrap; align-items:center; gap:10px; padding:18px 22px; border-radius:14px; background:#faf9fe; border:1px dashed #cfc6ef;}
+.icsr-out strong {font-size:15px; color:#2a2160; margin-right:6px;}
+.icsr-out span {padding:6px 14px; border-radius:16px; background:#fff; border:1px solid #e1dbf5; font-size:14px; color:#4a4470;}
+@media (max-width:1100px){ .icsr-comp {grid-template-columns:repeat(3,1fr);} .icsr-step {grid-template-columns:repeat(2,1fr);} .icsr-step li:after {display:none;} }
+@media (max-width:640px){
+	.icsr-head {padding:24px 20px; margin-bottom:28px;} .icsr-head h3 {font-size:22px;} .icsr-head p {font-size:14.5px;}
+	.icsr-t {font-size:18px;}
+	.icsr-why, .icsr-comp, .icsr-step {grid-template-columns:1fr; gap:10px; margin-bottom:30px;}
+}
