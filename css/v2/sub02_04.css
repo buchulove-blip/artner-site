@@ -130,3 +130,6 @@
 .p-ic .ic-rows ul li:before {content:""; position:absolute; left:2px; top:.8em; width:6px; height:6px; border-radius:50%; background:var(--rn-primary,#6a4fc8);}
 @media (max-width:1024px){ .p-ic .ic-intl {grid-template-columns:1fr 220px; gap:28px;} .p-ic .ic-rows > li {grid-template-columns:1fr; gap:16px;} }
 @media (max-width:640px){ .p-ic .ic-intl {grid-template-columns:1fr;} .p-ic .ic-intl .seal img {max-width:180px;} .p-ic .ic-rows .ib {flex-basis:52px; width:52px; height:52px;} .p-ic .ic-rows strong {font-size:17px;} }
+.p-ic > .rn-h2.long {font-size:26px; white-space:nowrap;}
+@media (max-width:1024px){ .p-ic > .rn-h2.long {white-space:normal; font-size:22px;} }
+.p-ic #certification > .ic-intl:first-child {margin-top:0;}
