@@ -554,4 +554,4 @@ input[type=checkbox] {width:18px; height:18px; accent-color:var(--rn-primary); v
 .rn-svc-grid .ph {width:auto; max-width:none; height:100%; object-fit:fill;}
 .rn-svc-grid .desc {margin-left:20px; max-width:250px;}
 @media (max-width:640px){ .rn-svc-grid .ph {width:auto; height:100%;} .rn-svc-grid .desc {max-width:none; margin:10px 40% 0 0;} }
-@media (min-width:769px){ .rn-points.two {grid-template-columns:repeat(2,1fr); max-width:900px;} }
+@media (min-width:641px){ .rn-points.two {grid-template-columns:repeat(2,1fr); max-width:900px;} }
