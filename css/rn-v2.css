@@ -196,3 +196,6 @@
 	#sub .sub-visual.rn-hero:after {width:80%; opacity:.55;}
 }
 #sub .sub-visual.rn-hero.ai-hero:after {-webkit-mask-image:linear-gradient(90deg,transparent 0%,transparent 22%,rgba(0,0,0,.6) 45%,#000 62%); mask-image:linear-gradient(90deg,transparent 0%,transparent 22%,rgba(0,0,0,.6) 45%,#000 62%);}
+/* 배너 제목 앞 보라색 막대 제거 */
+#sub .sub-visual.rn-hero.bar .in h2, #sub .sub-visual.rn-hero.bar .in p, #sub .sub-visual.rn-hero.clients-hero .in p {padding-left:0;}
+#sub .sub-visual.rn-hero.bar .in h2:before, #sub .sub-visual.rn-hero.clients-hero .in p:before {display:none;}
