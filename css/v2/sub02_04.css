@@ -109,3 +109,24 @@
 @media (max-width:640px){
 	#sub .sub-visual.rn-hero {background-position:0 0, -20px center, 0 0;}
 }
+
+/* 내부통제 국제인증 소개 */
+.p-ic .ic-intl {display:grid; grid-template-columns:1fr 300px; gap:48px; align-items:center; margin:44px 0 36px;}
+.p-ic .ic-intl .ttl {font-size:24px; font-weight:700; color:#1f1a3d; margin-bottom:22px;}
+.p-ic .ic-intl h5 {font-size:17px; font-weight:700; color:var(--rn-primary,#6a4fc8); margin:24px 0 10px;}
+.p-ic .ic-intl h5:first-of-type {margin-top:0;}
+.p-ic .ic-intl p, .p-ic .ic-intl li {font-size:15.5px; line-height:1.85; color:#4a4f66; word-break:keep-all;}
+.p-ic .ic-intl b {color:var(--rn-primary-dark,#5639b3); font-weight:700;}
+.p-ic .ic-intl ul li {position:relative; padding-left:14px;}
+.p-ic .ic-intl ul li:before {content:""; position:absolute; left:2px; top:.8em; width:5px; height:5px; border-radius:50%; background:#4a4f66;}
+.p-ic .ic-intl .seal img {width:100%; max-width:300px; display:block; margin:0 auto;}
+.p-ic .ic-rows {margin:0 0 56px; border-top:1px solid #e4e1ef;}
+.p-ic .ic-rows > li {display:grid; grid-template-columns:1fr 1.25fr; gap:32px; align-items:center; padding:30px 0; border-bottom:1px solid #e4e1ef;}
+.p-ic .ic-rows .hd {display:flex; align-items:center; gap:18px;}
+.p-ic .ic-rows .ib {flex:0 0 64px; width:64px; height:64px; border:2px solid var(--rn-primary,#6a4fc8); border-radius:16px; color:var(--rn-primary,#6a4fc8); display:flex; align-items:center; justify-content:center;}
+.p-ic .ic-rows .ib svg {width:28px; height:28px;}
+.p-ic .ic-rows strong {font-size:19px; color:#1f1a3d; word-break:keep-all;}
+.p-ic .ic-rows ul li {position:relative; padding-left:16px; font-size:15.5px; line-height:1.9; color:#3c4058; word-break:keep-all;}
+.p-ic .ic-rows ul li:before {content:""; position:absolute; left:2px; top:.8em; width:6px; height:6px; border-radius:50%; background:var(--rn-primary,#6a4fc8);}
+@media (max-width:1024px){ .p-ic .ic-intl {grid-template-columns:1fr 220px; gap:28px;} .p-ic .ic-rows > li {grid-template-columns:1fr; gap:16px;} }
+@media (max-width:640px){ .p-ic .ic-intl {grid-template-columns:1fr;} .p-ic .ic-intl .seal img {max-width:180px;} .p-ic .ic-rows .ib {flex-basis:52px; width:52px; height:52px;} .p-ic .ic-rows strong {font-size:17px;} }
