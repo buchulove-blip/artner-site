@@ -1,0 +1,16 @@
+.ics {margin:8px 0 56px;}
+.ics-wrap {display:grid; grid-template-columns:1fr 1fr; gap:36px; align-items:stretch;}
+.ics-card {padding:40px 38px; border-radius:20px; background:linear-gradient(135deg,#2a2160,#4a35a8); color:#fff;}
+.ics-card .eb {display:block; font-size:13px; letter-spacing:.18em; color:#c9b8ff; font-weight:600; margin-bottom:14px;}
+.ics-card h4 {font-size:26px; font-weight:700; line-height:1.35; margin-bottom:18px; word-break:keep-all;}
+.ics-card p {font-size:15.5px; line-height:1.85; color:rgba(255,255,255,.86); word-break:keep-all;}
+.ics-pts {display:flex; flex-direction:column;}
+.ics-pts li {display:flex; gap:20px; align-items:flex-start; padding:22px 4px; border-bottom:1px solid #e6e2f3;}
+.ics-pts li:first-child {padding-top:6px;}
+.ics-pts li:last-child {border-bottom:0;}
+.ics-pts .ic {flex:0 0 56px; width:56px; height:56px; border-radius:50%; background:var(--rn-primary-soft,#f1edfc); color:var(--rn-primary,#6a4fc8); display:flex; align-items:center; justify-content:center;}
+.ics-pts .ic svg {width:26px; height:26px;}
+.ics-pts strong {display:block; font-size:18px; color:#1f1a3d; margin-bottom:6px;}
+.ics-pts p {font-size:15px; line-height:1.7; color:#555b70; word-break:keep-all;}
+@media (max-width:1024px){ .ics-wrap {grid-template-columns:1fr; gap:24px;} }
+@media (max-width:640px){ .ics-card {padding:28px 22px;} .ics-card h4 {font-size:21px;} .ics-pts .ic {flex-basis:46px; width:46px; height:46px;} .ics-pts strong {font-size:16.5px;} }
