@@ -32,3 +32,10 @@
 	.icsr-t {font-size:18px;}
 	.icsr-why, .icsr-comp, .icsr-step {grid-template-columns:1fr; gap:10px; margin-bottom:30px;}
 }
+.icsr-why {grid-template-columns:repeat(2,1fr);}
+.icsr-why li.wide {grid-column:1/-1; padding:28px 28px 24px; background:#fff; border-color:#ddd5f5; box-shadow:0 6px 18px rgba(60,40,140,.06);}
+.icsr-why .facts {display:grid; grid-template-columns:repeat(2,1fr); gap:10px 18px; margin:16px 0 14px;}
+.icsr-why .facts li {padding:14px 16px; border-radius:12px; background:#f6f3fd; border:0; font-size:14.5px; line-height:1.6; color:#4a4f66; word-break:keep-all;}
+.icsr-why .facts b {display:block; margin-bottom:4px; font-size:15px; color:var(--rn-primary);}
+.icsr-why .note {display:block; font-size:13px; line-height:1.6; color:#8a86a0; word-break:keep-all;}
+@media (max-width:640px){ .icsr-why .facts {grid-template-columns:1fr;} .icsr-why li.wide {padding:22px 18px;} }
