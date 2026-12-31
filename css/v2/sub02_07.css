@@ -14,3 +14,9 @@
 .ics-pts p {font-size:15px; line-height:1.7; color:#555b70; word-break:keep-all;}
 @media (max-width:1024px){ .ics-wrap {grid-template-columns:1fr; gap:24px;} }
 @media (max-width:640px){ .ics-card {padding:28px 22px;} .ics-card h4 {font-size:21px;} .ics-pts .ic {flex-basis:46px; width:46px; height:46px;} .ics-pts strong {font-size:16.5px;} }
+.ics-sub {display:flex; align-items:center; gap:12px; font-size:22px; font-weight:700; color:#1f1a3d; margin:0 0 22px;}
+.ics-sub em {font-style:normal; font-size:15px; font-weight:700; color:var(--rn-primary,#6a4fc8); background:var(--rn-primary-soft,#f1edfc); border-radius:999px; padding:4px 12px;}
+.ics-eval {margin-top:16px;}
+.ics-eval .p-ic > section {margin-bottom:48px;}
+.ics-eval .p-ic > section:last-child {margin-bottom:0;}
+@media (max-width:640px){ .ics-sub {font-size:18px;} }
