@@ -86,3 +86,20 @@
 .rn-hero.dark .rn-quick {max-width:1400px;}
 @media (min-width:1201px){ .rn-hero.dark .rn-quick ul {grid-template-columns:repeat(6,1fr);} }
 @media (min-width:901px) and (max-width:1200px){ .rn-hero.dark .rn-quick ul {grid-template-columns:repeat(6,1fr);} }
+
+/* ---------- 메인 배너: 하위 페이지와 같은 옅은 분홍·보라 디자인 ---------- */
+.rn-hero.dark:before {background:radial-gradient(circle at 46% 330px,#efe9fc 0 190px,transparent 191px), radial-gradient(ellipse 120px 140px at 0 120px,#ece6fb 0 99%,transparent 100%), linear-gradient(180deg,#f7f3fd 0%,#fbf8fe 100%) !important;}
+.rn-hero.dark:after {display:block !important; content:""; position:absolute; z-index:0; top:0; right:0; bottom:58px; left:auto; width:62%; height:auto; border-radius:0; opacity:1; background:url("../../images/main/hero-dark.webp") 74% center/cover no-repeat; -webkit-mask-image:linear-gradient(90deg,transparent 0%,transparent 12%,rgba(0,0,0,.6) 35%,#000 55%); mask-image:linear-gradient(90deg,transparent 0%,transparent 12%,rgba(0,0,0,.6) 35%,#000 55%);}
+.rn-hero.dark .contain {position:relative; z-index:1;}
+.rn-hero.dark h2 {color:var(--rn-ink);}
+.rn-hero.dark p, .rn-hero.dark .txt p {color:var(--rn-text); text-shadow:none !important;}
+.rn-hero.dark .rn-btn.primary {background:var(--rn-primary); border:0;}
+.rn-hero.dark .rn-btn.line {background:#fff; color:var(--rn-primary); border:1.5px solid var(--rn-primary);}
+.rn-hero.dark .rn-btn.line:hover {background:var(--rn-primary-soft);}
+@media (max-width:640px){
+	.rn-hero.dark:before {background:radial-gradient(ellipse 70px 80px at 0 60px,#ece6fb 0 99%,transparent 100%), linear-gradient(180deg,#f7f3fd 0%,#fbf8fe 100%) !important; height:340px;}
+	.rn-hero.dark:after {bottom:auto; height:340px; width:85%; opacity:.5; background-image:url("../../images/main/hero-dark-m.webp"); background-position:70% 0;}
+}
+@media (min-width:641px) and (max-width:1024px){
+	.rn-hero.dark:after {top:290px; bottom:auto; height:330px; width:100%; background-position:72% 40%; -webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 25%,#000 80%,transparent 100%); mask-image:linear-gradient(180deg,transparent 0%,#000 25%,#000 80%,transparent 100%);}
+}
